@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/special-reports/2026-11-28-world-wait-times.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-11-28T20:00:00-05:00</news:publication_date>
+<news:title>World Wait Times</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://objectivedailynews.com/editions/2026-11-28-evening-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-11-28T18:00:00-05:00</news:publication_date>
+<news:title>A Blast Beside a School in Kunar Kills 10 and Wounds 110, Ukraine's Day Count Reaches 10 Dead as Moscow Claims 1,246 Drones Downed, Taiwan Finishes Its Count With the Opposition Ahead and the Nuclear Referendum Passed, Washington Confirms the Pacific Archer Disabled in the Gulf of Oman, the Hundredth Parade Marches at 95 Percent of Itself, and Spain Goes Quiet Before Sunday's Vote</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/editions/2026-11-28-midday-watch.html</loc>
 <news:news>
 <news:publication>
@@ -130,17 +152,6 @@
 </news:publication>
 <news:publication_date>2026-11-27T00:00:00-05:00</news:publication_date>
 <news:title>Thanksgiving Closes With the Storm's Count at 961,000 Dark and the Parade Waiting for Saturday, Brent Holding at $96.19 in the Early Friday Trade After Its $96.57 Settlement, Asia Higher at Its Open With the Kospi Up 2.2 Percent, Europe's Next Central Bank President Named in Brussels, and No Word From Moscow on the Merkury Into a Sixth Day</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-11-26-evening-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-11-26T18:00:00-05:00</news:publication_date>
-<news:title>Europe Closes Up 1.8 Percent on the Tariff Caps With New York Dark, the Storm Leaves More Than 836,000 Without Power and the Parade on Saturday, a Second Refinery Is Confirmed Hit at Jazan While Ras Tanura's Owner Still Files No Word, Brent Settles at $96.57, and the ECB's Minutes Point to December</news:title>
 </news:news>
 </url>
 </urlset>
