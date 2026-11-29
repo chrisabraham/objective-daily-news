@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/editions/2026-11-29-sunday-reviews.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-11-29T04:10:00-05:00</news:publication_date>
+<news:title>Long Wave Is the Book of the Week, Cliff Booth Returns at 79 Percent, and the Replicants Come Back Divided</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://objectivedailynews.com/editions/2026-11-29-overnight-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-11-29T04:00:00-05:00</news:publication_date>
+<news:title>The Second Thousand-Drone Night—Moscow Counts 1,017 Downed Against Kyiv's 140 Launched the Other Way, With Strikes at 27 Locations and a Woman Dead in Odesa—Beijing Answers Taiwan's Count With the Word Reunification, Spain Opens Its Polls With the Right Ahead in Every Private Survey but One, and the Producers Meet at Midday With a Hold Agreed in Principle and Iraq's Number Still Disputed</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://objectivedailynews.com/special-reports/2026-11-29-duterte-icc.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-11-29T02:00:00-05:00</news:publication_date>
+<news:title>Rodrigo Duterte and the International Criminal Court</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/special-reports/2026-11-29-the-unrationed.html</loc>
 <news:news>
 <news:publication>
@@ -152,17 +185,6 @@
 </news:publication>
 <news:publication_date>2026-11-27T06:00:00-05:00</news:publication_date>
 <news:title>Mental Illness in America: The Hospital Census, the Prison Census, and a Century of Suicide Rates</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-11-27-overnight-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-11-27T04:00:00-05:00</news:publication_date>
-<news:title>Beijing Orders Its National Team Into a Falling Market and Shanghai Jumps Three Percent in an Afternoon, Tokyo Inflation Hits a Sixteen-Month High and Puts a December Hike in Tokyo in the File, Russia Sends 155 Drones Over Ukraine in the Night and Kyiv Counts Hits at 27 Locations, Brent Holds Above $96 With Sunday's Producers' Meeting Ahead, the Strait Counts No Crossing by Dawn, and Moscow Files No Word on the Merkury on a Sixth Day</news:title>
 </news:news>
 </url>
 </urlset>
