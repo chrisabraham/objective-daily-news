@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/special-reports/2026-11-30-the-relay.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-11-30T15:00:00-05:00</news:publication_date>
+<news:title>The Relay: Five Presidencies and the Emptying of the Asylums, 1963–1981</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://objectivedailynews.com/editions/2026-11-30-midday-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-11-30T12:00:00-05:00</news:publication_date>
+<news:title>Mr. Duterte Pleads Not Guilty at The Hague in His Own Voice—“I Plead Not Guilty to All the Three Charges”—Mr. Sánchez Resigns the Socialist Leadership and His Seat, Mr. Abascal Files Vox's Price in the Words National Priority and Remigration, Asia Closes With Seoul Up 6.21 Percent and the Nikkei Above 60,000, Wall Street Opens Higher and Gives Half of It Back by Midday, the Third Drone Night Gets Its Toll—11 Wounded in Zaporizhzhia and One Dead in Kaluga—and Washington Counts 3.04 Million Screened on Sunday</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/editions/2026-11-30-overnight-watch.html</loc>
 <news:news>
 <news:publication>
@@ -174,17 +196,6 @@
 </news:publication>
 <news:publication_date>2026-11-28T18:00:00-05:00</news:publication_date>
 <news:title>A Blast Beside a School in Kunar Kills 10 and Wounds 110, Ukraine's Day Count Reaches 10 Dead as Moscow Claims 1,246 Drones Downed, Taiwan Finishes Its Count With the Opposition Ahead and the Nuclear Referendum Passed, Washington Confirms the Pacific Archer Disabled in the Gulf of Oman, the Hundredth Parade Marches at 95 Percent of Itself, and Spain Goes Quiet Before Sunday's Vote</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-11-28-midday-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-11-28T12:00:00-05:00</news:publication_date>
-<news:title>The Morning's Drone Count Gets Its Dead—Seven Killed at an Enterprise in Nizhyn and Ten Across Ukraine in the Day Count, Moscow's Mayor Raises the Capital's Share of the Night to 462, Washington Confirms the Pacific Archer Disabled in the Gulf of Oman With 158 Ships Redirected Under the Blockade, the Strait Counts Three Crossings by Midday and Corrects Its Week to 37, the Hundredth Parade Marches on a Saturday at 95 Percent of Itself, Sunday's Producers Face a Capacity Audit With No Output Framework Past December 31, and the Storm's Last Pockets Are Counted County by County With Some Waiting Until Monday</news:title>
 </news:news>
 </url>
 </urlset>
