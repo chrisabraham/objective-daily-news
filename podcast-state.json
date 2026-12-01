@@ -106,5 +106,11 @@
     "voice": "avocado_v2:MAI_03",
     "bytes": 6159661,
     "duration": 769.872018
+  },
+  "2026-12-01-ebola-bundibugyo": {
+    "sha256": "273d38eed1389b73fceabc27e2f9f15b552c946e801baa5159d4a60938d6855a",
+    "voice": "avocado_v2:MAI_03",
+    "bytes": 14615852,
+    "duration": 1826.88
   }
 }
