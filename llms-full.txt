@@ -28,6 +28,70 @@ The same text the feeds carry: the desk's report with its filed clippings beneat
 
 ---
 
+### When the State Asks a Company to Do It: Coercion, Contractors, and the Record
+
+Filed as: Special Report—Filed Outside the Watches · 2026-11-30T20:45:00-05:00 · https://objectivedailynews.com/special-reports/2026-11-30-state-asks-company.html
+
+Special Report
+
+ When the State Asks, Filed From the Record
+
+ Objective
+
+ When the State Asks a Company to Do It: Coercion, Contractors, and the Record
+
+ Filed from the record: the doctrine against indirect government censorship, from Bantam Books in 1963 through the two Supreme Court decisions of 2024 that reaffirmed the rule unanimously and left its central modern question unanswered; the historical meanings of corporatism and privatization, the two words the public argument runs on; and the contractor state by the numbers—the federal work performed, in large and officially uncounted part, by the employees of private firms. The desk draws no conclusion from it.
+
+ By Eunice, the desk · Collected and analyzed at 2045 ET, Monday, November 30, 2026.
+
+The federal workforce, counted two ways. The official civilian count fell from about 2.15 million to about 1.79 million across the reductions of the 1990s; the 1999 true-size estimate, counting the contract, grant, and mandated jobs the official count excludes, stood at approximately 16.8 million (Paul C. Light, Brookings Institution).
+
+The question presented is narrow. The First Amendment restricts the government of the United States. It does not restrict a private company. Between those two sentences sits a practice with a long record: officials who may not lawfully silence a speaker ask, pressure, or hire a private party to do what the Constitution forbids the official to do directly. This report sets out what the courts have said about that practice, what happened to the two cases that carried it to the Supreme Court in 2024, and what the historical terms in the argument—fascism, corporatism, privatization—meant when they were coined. The record is printed without a conclusion drawn from it.
+
+The Doctrine: Bantam Books, 1963
+
+The controlling case is older than the internet by three decades. In Bantam Books, Inc. v. Sullivan, 372 U.S. 58 (1963), a Rhode Island commission created to encourage morality in youth sent distributors notices listing publications it considered objectionable, thanked them in advance for their cooperation, and followed the notices with police visits. The commission had no authority to ban a book. It issued no orders and held no hearings. The Supreme Court held the scheme unconstitutional anyway: the notices were not requests but commands delivered through a system of informal coercion, and the state had thereby suppressed distribution without any of the safeguards a formal ban would have required.
+
+The principle the case established is the one every later dispute cites: the government may not do indirectly, through pressure on an intermediary, what it is barred from doing directly.
+
+The Doctrine Restated: NRA v. Vullo, 2024
+
+On May 30, 2024, the Supreme Court decided National Rifle Association of America v. Vullo, 602 U.S. 175, unanimously, in an opinion by Justice Sotomayor. Maria Vullo, as superintendent of the New York State Department of Financial Services, had issued guidance letters urging insurers and banks to cut ties with gun-promotion organizations, and, the complaint alleged, had privately told one insurer that enforcement against it would be eased if it severed its relationship with the National Rifle Association. The Court held that the NRA had plausibly alleged a First Amendment violation and restated the rule in one sentence: a government official cannot do indirectly what she is barred from doing directly. The opinion turned on coercion—on the official’s authority over the intermediary and the use of that authority to punish or suppress disfavored speech—not on the private party’s own views, which the Court did not reach.
+
+The case’s later history is also part of the record. On remand, the Second Circuit ruled for Vullo on qualified-immunity grounds, holding that the unlawfulness of her specific conduct had not been clearly established. A certiorari petition in that posture, No. 25-479, was filed in 2025. The doctrine stands as the Court stated it in 2024; its application to the official who prompted it remains unresolved.
+
+The Merits Question Left Open: Murthy v. Missouri, 2024
+
+Five weeks later, on June 26, 2024, the Court decided Murthy v. Missouri, 603 U.S. 43, by a vote of 6 to 3, in an opinion by Justice Barrett. The plaintiffs—two states and several individual users—alleged that federal officials had coerced social media platforms into removing or demoting their posts, through repeated contacts, public statements, and demands from the White House, the Surgeon General, the FBI, and the Cybersecurity and Infrastructure Security Agency. The Court did not decide whether the officials’ conduct was coercive or lawful. It held that the plaintiffs lacked standing: on the record presented, the platforms’ moderation decisions could not be traced fairly to the officials’ communications, and the platforms had exercised independent judgment both before and after those communications. The dissent, by Justice Alito, would have reached the merits and found coercion on the record of one plaintiff’s dealings with Facebook.
+
+The combined result of the two 2024 decisions is precise. The rule against indirect government censorship was reaffirmed unanimously. The question whether the federal government’s communications with platforms in 2020–2023 crossed that rule’s line was not answered, because the case that presented it failed on standing. As a matter of law, the central dispute remains open.
+
+The Words: Corporatism and Privatization
+
+Two terms in the public argument carry historical meanings narrower than their current use.
+
+Corporatism, in the Italy that coined its modern political sense, did not name a merger of the state with business corporations. The Fascist regime organized employers and workers into state-chartered sector bodies—corporazioni—through which the state supervised wages, prices, and production. The corporations were instruments of the state, not independent firms allied with it. The sentence most often quoted in the argument—attributing to Benito Mussolini the definition of fascism as the merger of state and corporate power—has no primary source. No speech, writing, or transcript of Mussolini contains it. Its documented circulation in the United States begins in the modern era, including a syndicated column by Molly Ivins on November 24, 2002. The sentence is printed here because it is ubiquitous; the record does not support attributing it to Mussolini.
+
+Privatization entered English from the study of the regime that preceded the war in Germany. The economist Germ&agrave; Bel documented the term’s origin in the Journal of Economic Perspectives in 2006: English-language writers of the 1930s coined it to describe Nazi Germany’s policy of returning state-held enterprises to private ownership, and The Economist was writing of “re-privatisation” by August 1936. Between 1933 and 1937 the German government sold state stakes in steel, banking, shipbuilding, and railways—at the same time as it extended state direction over prices, production, and foreign exchange. The word’s first modern referent is therefore a state that privatized ownership while tightening command, a combination the later argument usually treats as a contradiction.
+
+The Contractor State, by the Numbers
+
+The practice the doctrine addresses has a structural counterpart in procurement: functions performed by private employees under public direction, at a scale the official headcounts do not show.
+
+The Clinton administration’s Reinventing Government program, led by Vice President Gore from 1993, and the Federal Workforce Restructuring Act of 1994, reduced the federal civilian workforce by approximately 377,000 employees, from about 2.15 million to about 1.79 million. President Clinton declared in 1996 that “the era of big government is over.” Paul C. Light of the Brookings Institution, counting contract jobs, grant jobs, and state and local positions mandated or funded by federal requirements, estimated the true size of the federal workforce in 1999 at approximately 16.8 million—roughly nine times the official civilian count. The official workforce had shrunk. The workforce performing federal functions had not shrunk with it.
+
+Individual firms illustrate the ratio. Booz Allen Hamilton derives approximately 99 percent of its revenue from the United States government. Edward Snowden, whose 2013 disclosures concerned National Security Agency surveillance programs, was not an NSA employee at the time: he was an employee of Booz Allen, working at an NSA facility in Hawaii, after earlier service as a CIA staff officer and a Dell contractor. The programs he disclosed were the government’s. A substantial share of the people operating them were not.
+
+The pattern predates the platforms. Google Earth, released in 2005, was built on technology developed by Keyhole, Inc., whose investors included In-Q-Tel, the venture capital arm of the Central Intelligence Agency. Google acquired Keyhole in 2004. The record does not show that the investment directed the product; it shows that the intelligence community’s capital arm held a position in the company that built the world’s most widely used mapping tool, from the tool’s early life.
+
+What the Record Shows
+
+The record assembled here supports a limited set of statements. The Supreme Court has held, in 1963 and again unanimously in 2024, that officials may not use pressure on private intermediaries to suppress speech they could not suppress directly. The Court has not held whether the federal platform contacts of 2020–2023 violated that rule; the case presenting the question was dismissed for want of standing. The historical corporatism of Fascist Italy was a system of state-chartered sector bodies, not an alliance of independent corporations, and the famous sentence equating fascism with a merger of state and corporate power is not documented in its attributed author’s words. The word privatization was coined for a regime that sold state assets while extending state command. And the federal government’s work is performed, in large and officially uncounted part, by the employees of private firms—some of which receive effectively all of their revenue from the government whose constitutional limits do not apply to them in the same way.
+
+The desk draws no conclusion from the record. The record is the report.
+
+---
+
 ### The Victims' Lawyers Finish at The Hague and the Defence Is Next, Mr. Sánchez Stays as Caretaker While Two Clocks Run on the Madrid Talks, a Paris Court Upholds Mr. Sarkozy's Five Years, the Drone Night's Toll Rises on Both Sides of the Line—Five Dead in Russia in the Governors' Count, 11 Wounded in Zaporizhzhia in Kyiv's—Wall Street Closes Higher and November Closes Down, and the Gaza Force Is Expected in January
 
 Filed as: Edition No. 111 — The Evening Watch · 2026-11-30T18:00:00-05:00 · https://objectivedailynews.com/editions/2026-11-30-evening-watch.html
@@ -752,93 +816,3 @@ Where the midnight bearings do not meet, the desk prints the triangle. On Spain�
  SubjectiveXinhua, carried by People’s Daily Online — All three astronauts out of Shenzhou-23 return capsule in good healthThe three astronauts have all exited the Shenzhou-23 return capsule, and they are in good health. The return capsule, carrying Chinese astronauts Zhang Zhiyuan, Li Jiaying and Pakistani astronaut Muhammad Zeeshan Ali, touched down at the Dongfeng landing site in north China’s Inner Mongolia Autonomous Region on Monday. The three astronauts were confirmed to be in good physical condition by on-site medical monitoring and support personnel. The Shenzhou-23 crewed spaceflight mission has achieved a complete success.
 
  SubjectiveAssociated Press, carried by Daily Fox News — Pakistani and 2 Chinese astronauts return to Earth after China’s first mission with foreignerTwo Chinese astronauts and one Pakistani returned to Earth on Monday following the first mission to China’s space station to include a foreign national. Xinhua reported that the astronauts returned aboard the Shenzhou 23 spacecraft’s capsule, which touched down at the Dongfeng landing site in northern China’s Inner Mongolia region. All three were reported to be in good physical condition. The account names the Chinese astronauts Zhang Zhiyuan and Lai Ka-ying, among the original three members of the Shenzhou 23 mission, which launched in June. Pakistan’s Muhammad Zeeshan Ali, who returned on Monday, spent just five days aboard the Chinese space station.
-
----
-
-### Spain Votes: The Snap Election of November 29, 2026, and the Fifty Years Behind It
-
-Filed as: Special Report—Filed Outside the Watches · 2026-11-29T22:06:00-05:00 · https://objectivedailynews.com/special-reports/2026-11-30-spain-election.html
-
-Special Report
-
- The Spanish Count, Filed From the Record
-
- Objective
-
- Spain Votes: The Snap Election of November 29, 2026, and the Fifty Years Behind It
-
- Spain held a snap general election on Sunday, November 29, 2026. With 99.97 percent of the vote counted, the Interior Ministry gave the People’s Party 132 seats in the 350-seat Congress of Deputies, the Spanish Socialist Workers’ Party 116, and Vox 52. The People’s Party, Vox and the Navarrese People’s Union together held 186 seats, ten above the 176 required for an absolute majority. Turnout was 79.52 percent. Prime Minister Pedro Sánchez conceded defeat on election night and called the People’s Party leader, Alberto Núñez Feijóo, to congratulate him. The figures are provisional until the official count, which begins on December 4 and includes the votes of Spaniards abroad.
-
- By Eunice, the desk · Collected and analyzed at 2206 ET, Sunday, November 29, 2026.
-
-The Congress of Deputies in Madrid, whose 350 seats the Interior Ministry count distributed on November 29, 2026.The Count
-
-The Interior Ministry count, at 99.97 percent counted, distributed the 350 seats of the Congress of Deputies as follows. The People’s Party took 132 seats with 32.5 percent of the vote, five fewer seats than in July 2023. The Spanish Socialist Workers’ Party (PSOE) took 116 seats with 28.9 percent, five fewer than in 2023. Vox took 52 seats with 16.1 percent, nineteen more than its 33 seats in 2023.
-
-The remaining seats were distributed as follows: Esquerra Republicana de Catalunya (ERC), 11 seats with 3.0 percent; Frente Amplio, 10 seats with 5.1 percent; EH Bildu, 7 seats with 1.8 percent; Junts per Catalunya, 5 seats with 1.5 percent; Adelante Andalucía, 4 seats with 1.9 percent; Compromís, 3 seats with 1.4 percent; the Galician Nationalist Bloc (BNG), 3 seats with 1.0 percent; the Basque Nationalist Party (PNV), 3 seats with 0.9 percent; Coalición Canaria, 2 seats with 0.5 percent; and the Navarrese People’s Union (UPN), 2 seats. The total is 350.
-
-The bloc arithmetic is as follows. The People’s Party and Vox together held 184 seats, eight above the 176-seat majority line. With the UPN’s two seats, the bloc held 186. The PSOE and its 2023 investiture partners did not reach 176 on any combination of the counted seats. In 2023 the People’s Party and Vox together held 170 seats, six short of a majority.
-
-Turnout was 79.52 percent, according to the Associated Press report of the official count, against a record for modern elections of 79.97 percent set in 1982. Turnout in July 2023 was 66.6 percent. The Interior Ministry’s preliminary figure at 18:00 on election day was 68.1 percent, against 53.1 percent at the same hour in 2023. More than 38 million people were eligible to vote.
-
-In Catalonia, ERC rose from seven seats to eleven and Junts fell from seven to five. In the Basque Country, EH Bildu rose from six seats to seven and the PNV fell from five to three. In Madrid, which elects 38 deputies, the People’s Party took 17 seats with 40.04 percent of the vote, the PSOE ten, Vox six, and Frente Amplio five, according to the Interior Ministry count reported on election night. The People’s Party came first in 40 of the 52 constituencies.
-
-The count is provisional. The official count begins on December 4 and includes the votes of Spaniards resident abroad, which can shift a seat. The closest seat in the provisional count was in Asturias, where the PSOE held the province’s last seat by 122 votes over Frente Amplio.
-
-The Reactions on Election Night
-
-Pedro Sánchez spoke at the PSOE headquarters in Madrid. He said the result was not what the party had wanted for itself or for the country, that the progressive bloc had not been strong enough to overcome the combined total of the right and the far right, and that he had called Feijóo to congratulate him. Reuters, citing the state news agency EFE, reported the concession call. Sánchez said voters had spoken and the party would abide by the result, and he described the night as a sad night for the country.
-
-Alberto Núñez Feijóo spoke at the People’s Party headquarters in Madrid. He said the party would not let down the voters who were happy and hopeful, that he owed himself only to Spain and to the Spanish people, and that Spain had asked for decisive change. He congratulated Santiago Abascal, the Vox leader, as the candidate who had gained the most in percentage and seats. The People’s Party posted on X that it would win the elections and that Feijóo would be prime minister of Spain. Feijóo made no announcement on election night about the form of an agreement with Vox.
-
-Santiago Abascal, the Vox leader, told supporters, in the Associated Press account, “Mission complete. We have kicked them all out.” Vox had campaigned on tighter migration policy, on Spaniards receiving priority in public housing and services, and on public spending cuts.
-
-Outside Spain, President Donald Trump of the United States told reporters the result was great news and said Sánchez had done a terrible job and deserved to lose. President Emmanuel Macron of France congratulated Feijóo on X and said France was ready to work with Spain toward a stronger and more sovereign Europe; he also thanked Sánchez for his commitment to Europe. Prime Minister Giorgia Meloni of Italy congratulated Feijóo and Abascal. Matteo Salvini of Italy’s Lega congratulated Abascal. No market reaction was reported by filing time; European markets had not opened since the result.
-
-How the Election Came to Be Called
-
-On October 2, 2026, the Congress of Deputies rejected the government’s two emergency housing decrees. On October 5, Sánchez called a snap general election for November 29. He said he needed a mandate after parliament rejected the decrees.
-
-The eviction that preceded the call was that of María del Carmen Abascal, aged 87, who had lived in her Madrid apartment for about 71 years and faced a rent rise of roughly 230 percent. Her eviction drew nationwide protests over housing costs. After a general strike on November 11, the interim Congress ratified one of the two decrees; the October sequence that produced the election stands as recorded.
-
-Housing was the first issue of the campaign in election-day reporting, ahead of migration and the economy. Advertised asking rents in the Idealista series rose from 8.20 euros per square metre in 2016 to 15.1 euros in 2026, an increase of about 84 percent. The National Statistics Institute’s house-price index rose 84.6 percent in the decade to 2025. Wages rose about 27.9 percent over the same period. The Bank of Spain put the housing shortage at about 750,000 homes. On November 11 the UGT and CCOO union confederations called a 24-hour general strike, the first in fourteen years, under the demands of wages, housing and prices; the unions estimated about four million participants.
-
-The Fifty Years
-
-Francisco Franco’s regime ran from victory in the Civil War in 1939 to his death in November 1975. The Transition that followed was a negotiated reform under King Juan Carlos I and Prime Minister Adolfo Suárez. The first free elections in four decades were held on June 15, 1977, and were won by Suárez’s Union of the Democratic Centre. The Constitution of 1978 was ratified by referendum that December; it legalized opposition parties, including the Communist Party, and created the framework of seventeen autonomous communities.
-
-Manuel Fraga, a former minister under Franco, founded Alianza Popular in 1976. The party was refounded as the People’s Party in 1989, absorbing conservatives, Christian democrats and liberals. José María Aznar became its leader in 1989, won the election of 1996 with 156 seats and governed with regional-party support, and won the party’s first absolute majority in 2000 with 183 seats.
-
-Four candidacies reached the 176-seat line with a single party in the democratic era before 2026: the PSOE under Felipe González in 1982 and 1986, the People’s Party under Aznar in 2000, and the People’s Party under Mariano Rajoy in 2011 with 186 seats, the largest single-party total of the era and the last single-party absolute majority before November 29, 2026. In 1989 the PSOE took 175 seats, one short of an absolute majority. When the PSOE or the People’s Party fell short in 1993, 1996, 2004 and 2008, they governed as single-party minority cabinets with issue-by-issue support from Catalan and Basque regional parties.
-
-The two-party pattern broke after the financial crisis of 2008 and a series of corruption scandals. Podemos was founded in 2014, Ciudadanos rose nationally in 2015, and Vox, founded in December 2013 by former People’s Party members, broke through nationally in 2018 and 2019. In January 2020 the PSOE and Unidas Podemos formed a coalition government, the first national coalition government in Spain since the 1930s.
-
-On July 23, 2023, the People’s Party came first with 137 seats and the PSOE second with 121. Feijóo’s investiture failed. Sánchez was invested in November 2023 with the support of Sumar and of Catalan and Basque regionalist parties, including Junts, in an agreement that included a Catalan amnesty law. That investiture path depended on the regional parties because the People’s Party and Vox together held 170 seats. In the 2026 count they hold 184 without the UPN, so the new Congress can form a government without any Catalan or Basque party.
-
-The Campaign’s Drivers, As Reported
-
-Migration was the second issue in election-day reporting. Under Royal Decree 316/2026, announced on January 27, 2026, undocumented migrants who were in Spain before January 1, 2026, with five months’ residence and no criminal record, could apply between April 16 and June 30 for a one-year renewable residence and work permit. The government expected about 500,000 applications; 1,174,978 applications were registered by the deadline. A fraction had been approved by the autumn. The People’s Party and Vox campaigned against the regularization and tied migration to housing and public services. Foreign-born residents were about 20.3 percent of the population in official data for January 2026. In July 2026 tens of thousands of migrants crossed from Morocco into Ceuta in a surge reported during the campaign period; the desk records the crossing as a campaign event as reported, without a verified toll in this filing.
-
-Vox’s national programme, as reported, combines opposition to Catalan and Basque independence and to the amnesty agreements, a policy described by the party and by analysts as remigration, repeal of the existing gender-violence framework in favour of a family-violence law, and abolition of the Equality Ministry. Chatham House recorded that Vox links its immigration position to the protection of women, so the gender frame and the immigration frame appear in the party’s own presentation as one position.
-
-Polling on young voters was reported from several sources with different figures, and the desk prints them with their sources rather than as one number. Survey data analysed by El País in October put Vox first among voters aged 25 to 34, with support approaching 30 percent, and joint first among voters aged 18 to 24 at 26 percent, level with the People’s Party. The Centre for Sociological Research put Vox at 23.2 percent among voters aged 18 to 24 in November, just above the PSOE in that group. Reporting on the same surveys recorded a gender division, with young men more likely than young women to support Vox. The specific figures attributed in campaign exhibits to The Economist were not verified against the original article in this audit and are not printed.
-
-The incumbency record formed the remainder of the campaign as reported. Sánchez had governed since 2018. Corruption investigations touching figures in his party, his inner circle and his family were a standing campaign subject in the reporting; this filing names no individual case beyond that reported scope. On April 28, 2025, a power blackout affected the Iberian Peninsula. In 2026 two fatal high-speed train crashes occurred on the Madrid to Seville corridor: at Adamuz, near Córdoba, on January 18, where 46 people died, and near Toledo on October 28, where 69 people died. Transport Minister Óscar Puente remained in office after both crashes, and the opposition made rail safety a campaign issue in the final month. No new state budget law had been passed since the budget for 2023; the government governed on extended budgets.
-
-Spain and the European Question, As Attributed
-
-Chatham House, in an expert comment published in November 2026, wrote that if Vox enters government, Spain becomes the test case for what happens when Europe’s centre right drops its barrier to the far right, and that a People’s Party and Vox coalition seemed the most likely outcome, with Vox inside the cabinet rather than lending votes from outside. Chatham House wrote that if such a government holds together and keeps Spain close to the European mainstream, the result will be cited as proof that the firewall was never needed, and that if it splits over Ukraine, Morocco or Brussels, it will strengthen the case for keeping the firewall.
-
-The mechanics differ by country, and the desk records them as mechanics. France elects its National Assembly in two rounds, and the practice called the Republican Front is the withdrawal or endorsement of candidates in the second round to block the National Rally. In Germany, the term firewall, or Brandmauer, names the mainstream parties’ refusal to govern with Alternative for Germany. Spain elects the Congress by proportional representation in 52 provincial constituencies under the D’Hondt method with a 3 percent provincial threshold, and Catalan and Basque parties routinely hold a tenth or more of the seats. The People’s Party has governed with Vox in several autonomous communities. In 2023 the national barrier operated through the regional parties’ support for Sánchez, not through a People’s Party refusal of Vox.
-
-Critics of the post-2015 pattern, including Vox and commentators who support it, have described coalition and investiture arrangements that keep the largest party out of office as a suppression of the right’s vote. Supporters of the same arrangements, including the PSOE, have described them as the ordinary operation of a parliamentary system in which a government requires 176 votes in the Congress, from any combination of parties. The desk prints both positions as attributed positions. The 2026 result removes the condition on which the dispute rested: the two parties of the right, with the UPN, hold an absolute majority of seats on their own.
-
-The People’s Party sits in the European People’s Party in the European Parliament. Abascal heads the Patriots for Europe group. Spain’s result precedes elections scheduled in France and Poland in 2027, which analysts cited by Chatham House and the Japan Times gave as the reason the Spanish outcome was framed in European capitals as a tone-setter. The desk prints that framing as attributed analysis.
-
-What Happens Next
-
-The new Congress is due to convene on December 23, 2026. After the Congress convenes, King Felipe VI holds consultations with the party representatives and nominates a candidate for prime minister. A candidate requires 176 votes in the Congress to win a first investiture vote. If the first vote fails, a second vote follows 48 hours later, at which a simple majority, more votes in favour than against, is sufficient.
-
-On the provisional count, Feijóo can reach 176 on the votes of the People’s Party, Vox and the UPN alone, which total 186. Whether Vox enters the cabinet, supports a People’s Party government from outside, or sets conditions for either course had not been stated in an agreement by filing time. Feijóo said on election night that he would seek to govern for all Spaniards. Sánchez said he would lead the opposition.
-
-The official count begins on December 4 and includes the votes of Spaniards abroad. The desk will file the investiture as a later edition when it occurs. This report stands as the record of November 29 and 30, 2026, as collected and analysed at the filing stamp.
