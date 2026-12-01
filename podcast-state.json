@@ -82,5 +82,29 @@
     "voice": "avocado_v2:MAI_03",
     "bytes": 7075601,
     "duration": 884.352018
+  },
+  "2026-11-08-genocide-and-conquest": {
+    "sha256": "265127db4c8caced60276b4c7728f9d7b60d82094af1878fe3ebc832fdc7fd2f",
+    "voice": "avocado_v2:MAI_03",
+    "bytes": 18491769,
+    "duration": 2311.368005
+  },
+  "2026-11-30-the-relay": {
+    "sha256": "88af6de63a012e095b1e4430a94d287a6c0b4e09a9ca19e36ebbb305c285475e",
+    "voice": "avocado_v2:MAI_03",
+    "bytes": 16764744,
+    "duration": 2095.512018
+  },
+  "2026-11-30-ar15-bans-supreme-court": {
+    "sha256": "2eccb2197caa7f1d75772916ca4986802219b603995f435ae1acf0cdc83723c5",
+    "voice": "avocado_v2:MAI_03",
+    "bytes": 15321341,
+    "duration": 1915.08
+  },
+  "2026-11-30-state-asks-company": {
+    "sha256": "2deff73194bcb87d40e7d1c98d7f54c5493f5cb0a22e0d3fa12fb8fda8d801f8",
+    "voice": "avocado_v2:MAI_03",
+    "bytes": 6159661,
+    "duration": 769.872018
   }
 }

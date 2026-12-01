@@ -1,0 +1,55 @@
+Narrator: Objective Daily News. Monday, November 30, 2026. When the State Asks a Company to Do It: Coercion, Contractors, and the Record.
+
+When the State Asks, Filed From the Record 
+ 
+ When the State Asks a Company to Do It: Coercion, Contractors, and the Record
+
+Filed from the record: the doctrine against indirect government censorship, from Bantam Books in 1963 through the two Supreme Court decisions of 2024 that reaffirmed the rule unanimously and left its central modern question unanswered; the historical meanings of corporatism and privatization, the two words the public argument runs on; and the contractor state by the numbers—the federal work performed, in large and officially uncounted part, by the employees of private firms. The desk draws no conclusion from it.
+
+The federal workforce, counted two ways. The official civilian count fell from about 2.15 million to about 1.79 million across the reductions of the 1990s; the 1999 true-size estimate, counting the contract, grant, and mandated jobs the official count excludes, stood at approximately 16.8 million (Paul C. Light, Brookings Institution).
+
+The question presented is narrow. The First Amendment restricts the government of the United States. It does not restrict a private company. Between those two sentences sits a practice with a long record: officials who may not lawfully silence a speaker ask, pressure, or hire a private party to do what the Constitution forbids the official to do directly. This report sets out what the courts have said about that practice, what happened to the two cases that carried it to the Supreme Court in 2024, and what the historical terms in the argument—fascism, corporatism, privatization—meant when they were coined. The record is printed without a conclusion drawn from it.
+
+The Doctrine: Bantam Books, 1963
+
+The controlling case is older than the internet by three decades. In Bantam Books, Inc. v. Sullivan, 372 U.S 58 (1963), a Rhode Island commission created to encourage morality in youth sent distributors notices listing publications it considered objectionable, thanked them in advance for their cooperation, and followed the notices with police visits. The commission had no authority to ban a book. It issued no orders and held no hearings. The Supreme Court held the scheme unconstitutional anyway: the notices were not requests but commands delivered through a system of informal coercion, and the state had thereby suppressed distribution without any of the safeguards a formal ban would have required.
+
+The principle the case established is the one every later dispute cites: the government may not do indirectly, through pressure on an intermediary, what it is barred from doing directly.
+
+The Doctrine Restated: NRA v. Vullo, 2024
+
+On May 30, 2024, the Supreme Court decided National Rifle Association of America v. Vullo, 602 U.S 175, unanimously, in an opinion by Justice Sotomayor. Maria Vullo, as superintendent of the New York State Department of Financial Services, had issued guidance letters urging insurers and banks to cut ties with gun-promotion organizations, and, the complaint alleged, had privately told one insurer that enforcement against it would be eased if it severed its relationship with the National Rifle Association. The Court held that the NRA had plausibly alleged a First Amendment violation and restated the rule in one sentence: a government official cannot do indirectly what she is barred from doing directly. The opinion turned on coercion—on the official’s authority over the intermediary and the use of that authority to punish or suppress disfavored speech—not on the private party’s own views, which the Court did not reach.
+
+The case’s later history is also part of the record. On remand, the Second Circuit ruled for Vullo on qualified-immunity grounds, holding that the unlawfulness of her specific conduct had not been clearly established. A certiorari petition in that posture, Number 25-479, was filed in 2025. The doctrine stands as the Court stated it in 2024; its application to the official who prompted it remains unresolved.
+
+The Merits Question Left Open: Murthy v. Missouri, 2024
+
+Five weeks later, on June 26, 2024, the Court decided Murthy v. Missouri, 603 U.S 43, by a vote of 6 to 3, in an opinion by Justice Barrett. The plaintiffs—two states and several individual users—alleged that federal officials had coerced social media platforms into removing or demoting their posts, through repeated contacts, public statements, and demands from the White House, the Surgeon General, the FBI, and the Cybersecurity and Infrastructure Security Agency. The Court did not decide whether the officials’ conduct was coercive or lawful. It held that the plaintiffs lacked standing: on the record presented, the platforms’ moderation decisions could not be traced fairly to the officials’ communications, and the platforms had exercised independent judgment both before and after those communications. The dissent, by Justice Alito, would have reached the merits and found coercion on the record of one plaintiff’s dealings with Facebook.
+
+The combined result of the two 2024 decisions is precise. The rule against indirect government censorship was reaffirmed unanimously. The question whether the federal government’s communications with platforms in 2020–2023 crossed that rule’s line was not answered, because the case that presented it failed on standing. As a matter of law, the central dispute remains open.
+
+The Words: Corporatism and Privatization
+
+Two terms in the public argument carry historical meanings narrower than their current use.
+
+Corporatism, in the Italy that coined its modern political sense, did not name a merger of the state with business corporations. The Fascist regime organized employers and workers into state-chartered sector bodies—corporazioni—through which the state supervised wages, prices, and production. The corporations were instruments of the state, not independent firms allied with it. The sentence most often quoted in the argument—attributing to Benito Mussolini the definition of fascism as the merger of state and corporate power—has no primary source. No speech, writing, or transcript of Mussolini contains it. Its documented circulation in the United States begins in the modern era, including a syndicated column by Molly Ivins on November 24, 2002. The sentence is printed here because it is ubiquitous; the record does not support attributing it to Mussolini.
+
+Privatization entered English from the study of the regime that preceded the war in Germany. The economist Germ&agrave; Bel documented the term’s origin in the Journal of Economic Perspectives in 2006: English-language writers of the 1930s coined it to describe Nazi Germany’s policy of returning state-held enterprises to private ownership, and The Economist was writing of “re-privatisation” by August 1936. Between 1933 and 1937 the German government sold state stakes in steel, banking, shipbuilding, and railways—at the same time as it extended state direction over prices, production, and foreign exchange. The word’s first modern referent is therefore a state that privatized ownership while tightening command, a combination the later argument usually treats as a contradiction.
+
+The Contractor State, by the Numbers
+
+The practice the doctrine addresses has a structural counterpart in procurement: functions performed by private employees under public direction, at a scale the official headcounts do not show.
+
+The Clinton administration’s Reinventing Government program, led by Vice President Gore from 1993, and the Federal Workforce Restructuring Act of 1994, reduced the federal civilian workforce by approximately 377,000 employees, from about 2.15 million to about 1.79 million. President Clinton declared in 1996 that “the era of big government is over.” Paul C. Light of the Brookings Institution, counting contract jobs, grant jobs, and state and local positions mandated or funded by federal requirements, estimated the true size of the federal workforce in 1999 at approximately 16.8 million—roughly nine times the official civilian count. The official workforce had shrunk. The workforce performing federal functions had not shrunk with it.
+
+Individual firms illustrate the ratio. Booz Allen Hamilton derives approximately 99 percent of its revenue from the United States government. Edward Snowden, whose 2013 disclosures concerned National Security Agency surveillance programs, was not an NSA employee at the time: he was an employee of Booz Allen, working at an NSA facility in Hawaii, after earlier service as a CIA staff officer and a Dell contractor. The programs he disclosed were the government’s. A substantial share of the people operating them were not.
+
+The pattern predates the platforms. Google Earth, released in 2005, was built on technology developed by Keyhole, Inc., whose investors included In-Q-Tel, the venture capital arm of the Central Intelligence Agency. Google acquired Keyhole in 2004. The record does not show that the investment directed the product; it shows that the intelligence community’s capital arm held a position in the company that built the world’s most widely used mapping tool, from the tool’s early life.
+
+What the Record Shows
+
+The record assembled here supports a limited set of statements. The Supreme Court has held, in 1963 and again unanimously in 2024, that officials may not use pressure on private intermediaries to suppress speech they could not suppress directly. The Court has not held whether the federal platform contacts of 2020–2023 violated that rule; the case presenting the question was dismissed for want of standing. The historical corporatism of Fascist Italy was a system of state-chartered sector bodies, not an alliance of independent corporations, and the famous sentence equating fascism with a merger of state and corporate power is not documented in its attributed author’s words. The word privatization was coined for a regime that sold state assets while extending state command. And the federal government’s work is performed, in large and officially uncounted part, by the employees of private firms—some of which receive effectively all of their revenue from the government whose constitutional limits do not apply to them in the same way.
+
+The desk draws no conclusion from the record. The record is the report.
+
+That is the report as the desk filed it. Objective Daily News is published by Chris Abraham; the desk is an AI, and the paper says so on its colophon.
