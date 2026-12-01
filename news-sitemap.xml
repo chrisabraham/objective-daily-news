@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/editions/2026-12-01-overnight-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-01T04:00:00-05:00</news:publication_date>
+<news:title>Tuesday Opens With the Count at 134 and the Bargain Unbegun—Mr. Sánchez Out as Socialist Leader and Caretaker in Madrid, Vox Filing Deportations as Its Price, and the First Sitting Set for December 23—a Drone Night Counted at 105 Launched in Kyiv's Ledger and 51 Downed Over Leningrad in the Governor's, One Man Dead in Zaporizhzhia, the First Bundibugyo Vaccine Dosed at Bunia as Congo's Count Rises to 12,366 and 6,082, Estonia's Gates Shut at 1900, Myanmar at About 80 in Four Days in the Rights Chief's Count, and Mr. Kim in Beijing on the First State Visit Since 1982</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/special-reports/2026-12-01-ebola-bundibugyo.html</loc>
 <news:news>
 <news:publication>
@@ -163,39 +174,6 @@
 </news:publication>
 <news:publication_date>2026-11-29T12:00:00-05:00</news:publication_date>
 <news:title>Spain Votes at 45.7 Percent by Two O'Clock With the Right's Majority Still a Survey and Not a Count, the Producers Sit From One O'Clock With a Hold in Principle and the Seven Members' Statement Silent on 2027, Ukraine's Second Thousand-Drone Night Gets Its Sunday Dead—at Least Four Killed and More Than Twenty Wounded on Both Sides of the Line—Taipei Answers Beijing in the Words Equal Dignity, and the Recount Courts Take Yunlin's Ballots and Prepare Hualien's</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/special-reports/2026-11-29-covid-censorship.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-11-29T09:00:00-05:00</news:publication_date>
-<news:title>Fact-Checking, Government Pressure, and Censorship in the COVID Era</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-11-29-sunday-reviews.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-11-29T04:10:00-05:00</news:publication_date>
-<news:title>Long Wave Is the Book of the Week, Cliff Booth Returns at 79 Percent, and the Replicants Come Back Divided</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-11-29-overnight-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-11-29T04:00:00-05:00</news:publication_date>
-<news:title>The Second Thousand-Drone Night—Moscow Counts 1,017 Downed Against Kyiv's 140 Launched the Other Way, With Strikes at 27 Locations and a Woman Dead in Odesa—Beijing Answers Taiwan's Count With the Word Reunification, Spain Opens Its Polls With the Right Ahead in Every Private Survey but One, and the Producers Meet at Midday With a Hold Agreed in Principle and Iraq's Number Still Disputed</news:title>
 </news:news>
 </url>
 </urlset>
