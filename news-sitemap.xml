@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/special-reports/2026-12-01-michael-caine.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-01T18:02:00-05:00</news:publication_date>
+<news:title>Michael Caine, Two-Time Academy Award Winner, Dies at 93</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://objectivedailynews.com/editions/2026-12-01-evening-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-01T18:00:00-05:00</news:publication_date>
+<news:title>The Day Whole at 1800—Ms. Ressa Testifies at The Hague That When Mr. Duterte Said He Would Kill, He Did, and the Defence Answers That the Killings Never Met the Law’s Threshold—Kyiv’s Bridges Reopen After a Day Attack of Four Ballistic Missiles, 36 Cruise Missiles and Near 100 Drones in Mr. Zelensky’s Count, Five Dead in the Capital in the Mayor’s Count and a Bridge Span Down at Cherkasy—Mr. Kim Is Banqueted in Beijing, Mr. Abascal Says the Madrid Talks Have Begun, Mr. Huang Tells Two House Committees He Gave No Secrets Away, and Wall Street Opens December Higher With the S&amp;P 500 at 7,404.20</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/editions/2026-12-01-midday-watch.html</loc>
 <news:news>
 <news:publication>
@@ -130,17 +152,6 @@
 </news:publication>
 <news:publication_date>2026-11-29T22:06:00-05:00</news:publication_date>
 <news:title>Spain Votes: The Snap Election of November 29, 2026, and the Fifty Years Behind It</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-11-29-evening-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-11-29T18:00:00-05:00</news:publication_date>
-<news:title>Spain Counts a Right Majority on Its Provisional Figures—the People's Party First, Vox Doubled, and Mr. Sánchez Congratulating Mr. Feijóo by Telephone—the Producers Hold Their Targets for the First Quarter in the Delegates' Word While Their Statement Lists No Quota for 2027 and Puts the Decision in June, Ukraine's Sunday Toll Rises to Six in the Wire's Later Count, and Taiwan's Two Margins Go to the Courts With Their Deposits Paid</news:title>
 </news:news>
 </url>
 </urlset>
