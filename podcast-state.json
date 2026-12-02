@@ -112,5 +112,11 @@
     "voice": "avocado_v2:MAI_03",
     "bytes": 14615852,
     "duration": 1826.88
+  },
+  "2026-12-02-ar15-oral-arguments": {
+    "sha256": "42cc546734fbb364efa1413f365f4a99c67b6cdf5fc5467e3d3cd9babef368a2",
+    "voice": "avocado_v2:MAI_03",
+    "bytes": 2015994,
+    "duration": 251.904014
   }
 }
