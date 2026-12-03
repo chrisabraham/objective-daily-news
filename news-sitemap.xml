@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/special-reports/2026-12-02-narcissism-of-small-differences.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-02T19:42:00-05:00</news:publication_date>
+<news:title>The Narcissism of Small Differences: Freud's Name for the Feuds of the Nearly Identical</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://objectivedailynews.com/editions/2026-12-02-evening-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-02T18:00:00-05:00</news:publication_date>
+<news:title>The Day Whole at 1800—A Ship Is Named in the Strait at Last, an LNG Carrier Outbound Struck by an Unknown Projectile in the UKMTO’s Report and Called the Liberia-Flagged MT Glasgow by India’s Shipping Minister, While the Guards’ Ledger Stands at Five and Washington’s Answer Stands at None—Tehran’s Chief of Staff Says No Infrastructure in the Region Will Be Left if Iran’s Is Hit, and Brent Settles at $95.33—Ukraine’s Interior Minister Counts 24 Dead and More Than 90 Injured in a Day of Strikes That Damaged the German Embassy in Kyiv, and in Brussels the Alliance Finds No Consensus on Shooting Down What Flies Over Ukraine—Ms. Ressa Finishes Under Cross-Examination at The Hague, Mr. Kim Takes Tea at Zhongnanhai and a Train Out of Beijing, Madrid’s Price Is Four Budgets in Writing, and the Dow Rises a Seventh Day While the Chips Fall</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/special-reports/2026-12-02-ar15-oral-arguments.html</loc>
 <news:news>
 <news:publication>
@@ -130,17 +152,6 @@
 </news:publication>
 <news:publication_date>2026-11-30T20:45:00-05:00</news:publication_date>
 <news:title>When the State Asks a Company to Do It: Coercion, Contractors, and the Record</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-11-30-evening-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-11-30T18:00:00-05:00</news:publication_date>
-<news:title>The Victims' Lawyers Finish at The Hague and the Defence Is Next, Mr. Sánchez Stays as Caretaker While Two Clocks Run on the Madrid Talks, a Paris Court Upholds Mr. Sarkozy's Five Years, the Drone Night's Toll Rises on Both Sides of the Line—Five Dead in Russia in the Governors' Count, 11 Wounded in Zaporizhzhia in Kyiv's—Wall Street Closes Higher and November Closes Down, and the Gaza Force Is Expected in January</news:title>
 </news:news>
 </url>
 </urlset>

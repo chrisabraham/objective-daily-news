@@ -9,7 +9,7 @@
 <copyright>© 2026 Chris Abraham</copyright>
 <managingEditor>cabraham@gmail.com (Chris Abraham)</managingEditor>
 <webMaster>cabraham@gmail.com (Chris Abraham)</webMaster>
-<lastBuildDate>Wed, 02 Dec 2026 16:12:59 -0500</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 21:01:21 -0500</lastBuildDate>
 <generator>make_podcast.py (Objective Daily News press room)</generator>
 <podcast:guid>d9e4b7a1-3c5f-4e8a-b2d1-6f0a9c8e5b47</podcast:guid>
 <podcast:locked>yes</podcast:locked>
@@ -24,6 +24,19 @@
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
 <image><url>https://objectivedailynews.com/images/podcast-cover.jpg</url><title>Objective Daily News</title><link>https://objectivedailynews.com/</link></image>
+<item>
+<title>The Narcissism of Small Differences: Freud's Name for the Feuds of the Nearly Identical</title>
+<link>https://objectivedailynews.com/special-reports/2026-12-02-narcissism-of-small-differences.html</link>
+<guid isPermaLink="false">5f684075-5aed-593b-b1e9-10f1c60b131d</guid>
+<pubDate>Wed, 02 Dec 2026 19:42:00 -0500</pubDate>
+<description>Objective Daily News special report, Wednesday, December 2, 2026. The narcissism of small differences is the name Sigmund Freud gave to the tendency of people and communities that are closely alike to direct ridicule, rivalry and hostility at one another over minor distinctions. Freud introduced the term in “The Taboo of Virginity,” written in 1917 and published in 1918, extended it to groups in Group Psychology and the Analysis of the Ego in 1921, and gave its best-known statement in Civilization and Its Discontents in 1930. Later writers applied it to sectarian schisms, factional disputes, neighboring towns and the wars of Yugoslavia&amp;rsquo;s breakup. The desk draws no conclusion from the record.</description>
+<itunes:title>The Narcissism of Small Differences: Freud's Name for the Feuds of the Nearly Identical</itunes:title>
+<itunes:author>Chris Abraham</itunes:author>
+<itunes:summary>Objective Daily News special report, Wednesday, December 2, 2026. The narcissism of small differences is the name Sigmund Freud gave to the tendency of people and communities that are closely alike to direct ridicule, rivalry and hostility at one another over minor distinctions. Freud introduced the term in “The Taboo of Virginity,” written in 1917 and published in 1918, extended it to groups in Group Psychology and the Analysis of the Ego in 1921, and gave its best-known statement in Civilization and Its Discontents in 1930. Later writers applied it to sectarian schisms, factional disputes, neighboring towns and the wars of Yugoslavia&amp;rsquo;s breakup. The desk draws no conclusion from the record.</itunes:summary>
+<itunes:duration>4:54</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<enclosure url="https://objectivedailynews.com/audio/2026-12-02-narcissism-of-small-differences.mp3" length="2367294" type="audio/mpeg"/>
+</item>
 <item>
 <title>Supreme Court Hears Arguments in Challenges to AR-15 Bans</title>
 <link>https://objectivedailynews.com/special-reports/2026-12-02-ar15-oral-arguments.html</link>
