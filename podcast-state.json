@@ -118,5 +118,11 @@
     "voice": "avocado_v2:MAI_03",
     "bytes": 2015994,
     "duration": 251.904014
+  },
+  "2026-12-03-compelled-speech-around-the-world": {
+    "sha256": "36c56401d1fe1a0eb721146dc857e9ed8cfe3f258bda3a7b71bc757cdaf0cea6",
+    "voice": "avocado_v2:MAI_03",
+    "bytes": 29148043,
+    "duration": 3643.416009
   }
 }
