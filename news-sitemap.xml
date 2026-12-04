@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/editions/2026-12-04-midnight-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-04T00:00:00-05:00</news:publication_date>
+<news:title>Thursday Settles and the Log Turns—Mr. Huang Heard in Public and Disbelieved in Public, With the Committee’s Subpoena for Mr. Lutnick Authorized on a Voice Vote, the President Defending the Witness on Social Media, and Three New Posts Named at Nvidia—Kyiv Struck in Daylight for a Third Straight Day, Four Dead at the Oasis Mall, the Mayor’s Count at 13 for Two Days and a Day of Mourning Declared in the Capital for Friday—the Glasgow Counted One of Three Attacks in the Maritime Centre’s Period, With No Third Ship Named and Brent Settled at $92.94—Ms. Ressa Discharged With the Bench’s Commendation, and P-1100 Waiting for Friday—and Leaves Open the Board’s Subpoena, the Glasgow’s Damage, Madrid’s Six Weeks, and Friday’s Jobs Report</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/special-reports/2026-12-03-concord-bias-reporting-system.html</loc>
 <news:news>
 <news:publication>
@@ -130,17 +141,6 @@
 </news:publication>
 <news:publication_date>2026-12-02T04:00:00-05:00</news:publication_date>
 <news:title>Wednesday Opens With Five Tankers Claimed on Mines in the Strait and None of Them Named—Two More in the Guards’ Wednesday Statement After Tuesday’s Three, and Brent at $95 in the Early Trade—412 Drones Counted Toward Moscow in the Mayor’s Ledger With 124 Downed at the Capital’s Edge, Mr. Buffett’s Tributes Filed From Omaha to the Exchange Floor, Ms. Ressa Returning to the Stand at The Hague for a Third Day, a Tea Ceremony in Beijing, and Madrid’s Bargain Taking Shape at Four Budgets With the Programme Before the Portfolios</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-12-02-midnight-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-02T00:00:00-05:00</news:publication_date>
-<news:title>Tuesday Settles and the Log Turns—Mr. Buffett Dead at 96 in Omaha With the Succession Already Run, Three Tankers Reported on Mines in the Strait of Hormuz and Brent Settled at $94.79, Kyiv’s Bridges Open With Five Dead in the Capital and a Span Down at Cherkasy, Ms. Ressa Heard and Questioned at The Hague, and Mr. Kim Banqueted in Beijing—and Leaves Open the Madrid Cabinet, Mr. Huang’s Two Remaining Days, Gaza’s January, and the Strait’s Unnamed Ships</news:title>
 </news:news>
 </url>
 </urlset>
