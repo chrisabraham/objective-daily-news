@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/editions/2026-12-08-midnight-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-08T00:00:00-05:00</news:publication_date>
+<news:title>Monday Settles in Red and Leaves Its Votes Uncast—Wall Street’s Close Stands as Filed, the Dow at 50,420.61, the S&amp;P 500 at 7,222.54 and the Nasdaq at 23,826.04, With the Chip Index Down 3.96 Percent—Ukraine’s Day Is Counted at 91 Clashes by 2200 in Kyiv—The Hague Names Its Third Witness, Ms. Sol Iglesias—Jerusalem’s Vote Stands Unscheduled at Midnight, on 47 Seats—Tehran’s Nuclear Chief Says the Supreme Leader Has Given No Permission for Talks—and the Federal Reserve Opens Its Last Meeting of the Year on Tuesday</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/editions/2026-12-07-evening-watch.html</loc>
 <news:news>
 <news:publication>
@@ -119,17 +130,6 @@
 </news:publication>
 <news:publication_date>2026-12-06T04:00:00-05:00</news:publication_date>
 <news:title>The Night Count in Banjul Widens Without a Winner—Barrow at 49.04 Percent With 18.87 Percent of The Gambia’s Marble Vote Reported, Darboe at 29.81 and Bensouda at 15.06, and No Declaration From the Commission—Ukraine Counts a Second Night: 117 of 127 Drones Neutralized Since Saturday Evening, the Zaporizhzhia Wounded at 23, Blackouts in Most Regions for Sunday, and a Ninth Ceasefire at the Nuclear Plant for a Power-Line Repair—the F-16 Inquiry Turns Toward Friendly Fire in the American Reporting, With No Ground Flash Seen and Iranian Surprise in the Intercepts, and No Finding Issued—Mr. Hegseth Asks Congress for $1.5 Trillion as a Bare Minimum With Funding Expiring December 11—the MH370 Search Resumes at Sea on Sunday, Twelve Years On—and Bondi Prepares for 15,000 and Wellington Names an Acting Finance Minister for December 9</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-12-06-midnight-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-06T00:00:00-05:00</news:publication_date>
-<news:title>Saturday Settles and the Log Turns—Nidal Hasan Executed by Firing Squad at Fort Hood, Pronounced Dead at 1:17 P.M., the First Military Firing Squad Since the Second World War—Russian Attacks Kill at Least 12 Across Ukraine and Target the Kaniv Dam on the Dnipro, Its Roadway Closed—Reko Diq Cleared, Eight Hostages Killed, One Australian and Two South Africans Among Them, and All Seven Attackers Dead, in the Government’s Final Form—Madrid’s Socialists Unanimous for a Caretaker Commission of 22 Under Ms. Armengol, With No Congress Date Set—Gambians Vote by Marble, the Count to Come Sunday—and Leaves Open the Cause of the F-16 in the Strait, the Fed on December 8–9, Nvidia’s 10-Q by December 9, and The Hague’s Third Witness on Monday</news:title>
 </news:news>
 </url>
 </urlset>
