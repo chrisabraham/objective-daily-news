@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/special-reports/2026-12-10-netanyahu-fall.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-10T22:00:00-05:00</news:publication_date>
+<news:title>The Fall of Benjamin Netanyahu: The Vote, the Successor Government, the Trial, the Pardon, and The Hague</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://objectivedailynews.com/special-reports/2026-12-10-canada-foreign-intelligence-service.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-10T21:45:00-05:00</news:publication_date>
+<news:title>Canada’s First Foreign Intelligence Service: The Announcement, the Mandate, the Money, and the Law to Come</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://objectivedailynews.com/editions/2026-12-10-evening-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-10T18:00:00-05:00</news:publication_date>
+<news:title>The Day Decides at 1800—Jerusalem Votes 58 to 50 and Mr. Eisenkot Is Sworn In as Israel’s Fifteenth Prime Minister—Wall Street Falls Three Percent, the Dow Down 1,586.58 Points to 49,148.59—Mr. Thune Gives Up the Package and Takes the House Bill Piecemeal—Kyiv’s Evening Brings Ballistic Missiles to the Southern Bridge—Mr. Putin Calls the Taking of All Donetsk Inevitable—and at The Hague Mr. Go Finishes in One Day and the Trial Adjourns for the Year</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/special-reports/2026-12-10-arctic-report-card.html</loc>
 <news:news>
 <news:publication>
@@ -20,17 +53,6 @@
 </news:publication>
 <news:publication_date>2026-12-10T12:00:00-05:00</news:publication_date>
 <news:title>Midday Corrects the Morning’s Counts—Chernihiv’s Rescue Is Complete: 32 Injured at the Shopping Centre, 37 in the Region—the Night’s Hits Settle at 14 Locations—Sloviansk Adds Two Killed and Six Injured, the Front Counts 164 Clashes—November Prices Fall 0.1 Percent in the Month, 3.7 Percent in the Year, Core at 2.9—Wall Street Opens Split—the Senate’s Only Road Is the House Bill—Jerusalem’s Session Opens at 5:30 P.M.—and at The Hague the Fifth Witness Has a Name: Vincent Go</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-12-10-overnight-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-10T04:00:00-05:00</news:publication_date>
-<news:title>Thursday Opens on a Sixth Night in Ukraine—105 Drones, 81 Downed or Suppressed, Hits at 18 Locations in One Count and 14 in Another—Moscow Counts 122 Downed and Claims Substations, a Chemical Plant and Two Ships—Chernihiv Closes at One Dead and 33 Injured—Asia’s Rally Trims: Kospi 1.8 Percent in the Later File—Mr. Thune Sets Up Votes on the House Bill—Jerusalem Votes Today—and P-0009 Is Due at The Hague</news:title>
 </news:news>
 </url>
 <url>
@@ -108,17 +130,6 @@
 </news:publication>
 <news:publication_date>2026-12-09T00:00:00-05:00</news:publication_date>
 <news:title>Tuesday Settles Its Toll and Its Ballot and Leaves Its Decisions for Wednesday and Friday—Ukraine’s Past-Day Toll Stands at Seven Killed and 49 Injured, Its Day Counted at 129 Clashes by 2200 in Kyiv—Wall Street’s Green Close Stands as Filed, the Dow at 50,738.80—Magdeburg’s Vote Is Final: Mr. Siegmund Premier With 44 Votes—At The Hague Mr. Lerma Testifies—Jerusalem’s Vote Stands Aimed at Thursday and Unscheduled—Qatar’s Accusation Against Iran Stands Unanswered—and the Federal Reserve Decides at 2 P.M. Wednesday</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-12-08-evening-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-08T18:00:00-05:00</news:publication_date>
-<news:title>The Day Whole at 1800—Ukraine’s Toll Settles at Seven Killed and 49 Injured in the Past-Day Tally, With Vinnytsia’s Injured Up to 13, Poltava’s at Eight, and Two Cities in Blackout—Washington’s Draft Order Would Suspend All Support to Ukraine and Redeploy Troops From Europe if the Government Shuts Down on Saturday—Wall Street Closes Higher and Snaps Its Slide, the S&amp;P 500 Up 0.48 Percent, Software Carrying the Day While the Chips Fade and Tesla Falls Again—Magdeburg Elects Mr. Siegmund Premier on the Second Ballot, 44 Votes, the AfD’s First State Government—At The Hague the Defence Names Six Errors in Ms. Iglesias’s Data and the Fourth Witness, P-1263, Is Identified as the Photojournalist Raffy Lerma—Jerusalem’s Vote Stands Unscheduled, With One Count at 55 to 54 Against—Qatar Blames Iran for the LNG Carrier Umm Slal, Struck in Hormuz With Its Crew Unhurt—and Gaza Counts 13 Weather Deaths in the Month</news:title>
 </news:news>
 </url>
 </urlset>
