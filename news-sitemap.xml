@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/editions/2026-12-11-midday-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-11T12:00:00-05:00</news:publication_date>
+<news:title>Midday Settles the Night’s Arithmetic—the Air Force Counts 34 Missiles and 130 Drones Downed, Hits at 23 Locations—the Toll at Six in the Reuters Count, Five in the President’s, Eight Killed and 67 Injured in the Day’s Widest Tally—the Southern Bridge Reopens One Way Only, the Metro Still Halted—a Car Blast in Central Kyiv Kills Four, Prosecutors Open a Terrorism Case—a Minibus Is Hit in Zaporizhzhia: Five Killed, Seven Injured—Asia Closes: Kospi Down 5.36 Percent, Nikkei Down 3.76, Taiex Down 5.31—Wall Street Opens Mixed—the Senate Votes at 11:45, No Result at 1200—Jerusalem’s Cabinet Counted at 23 and at 25—Pyongyang Names Denuclearisation Its Enemy</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/editions/2026-12-11-overnight-watch.html</loc>
 <news:news>
 <news:publication>
@@ -108,28 +119,6 @@
 </news:publication>
 <news:publication_date>2026-12-09T18:00:00-05:00</news:publication_date>
 <news:title>The Day Whole at 1800—The Federal Reserve Raises Its Rate a Quarter Point, Unanimously, to 4.00 to 4.25 Percent, and Its Projections Point to Two More Rises in 2027—Wall Street Swings Down 1.4 Percent on the Decision and Claws It All Back, the S&amp;P 500 Closing at 7,258.07, Up One Point—The House Passes Its Funding Bill 344 to 74 and the Senate Postpones Its Own Vote a Second Time, With Midnight Friday Still the Deadline—Mr. Eisenkot Signs With United Torah Judaism, Seven Seats, and Thursday’s Confidence Vote Now Stands in His Favour on Every Printed Count—Nvidia Files Its Delayed 10-Q at 4:41 P.M., Inside the Extension, With No Restatement—Ukraine’s Fifth Night Closes Its Count: Seven Wounded in Zaporizhzhia, Fires in Chernivtsi, 1,300 Kyiv Buildings Without Heat, and the Vinnytsia Wounded Carried at 16 in the Latest Account—At The Hague the Defence Cross-Examines Mr. Lerma on His Own List, and the Fifth Witness Is Not Ready—and Broadcom, After the Bell, Reports Revenue Up 97 Percent</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/special-reports/2026-12-09-the-unit.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-09T16:15:00-05:00</news:publication_date>
-<news:title>The Unit, 2006–2009: The Delta Force Series Built on a Founding Operator’s Memoir</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-12-09-midday-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-09T12:00:00-05:00</news:publication_date>
-<news:title>Midday Corrects the Morning’s Counts—Vinnytsia’s Injured Rise From Seven to Thirteen, and the Past Day’s Toll Stands at Four Killed and 41 Injured in the Widest Count—Moscow Files the Count the Night File Lacked: 125 Ukrainian Drones Downed Over 13 Regions—Wall Street Stands Higher at Midday, the Dow Up 173 Points, With the Fed’s Decision Two Hours Out and Some Accounts Already Printing the Rise as Done—Ottawa Raises to 2.75 Percent in Its Last Decision of the Year—Jerusalem’s Thursday Session Stands Set and Unapproved, Its Arithmetic Still Apart—Mr. Lerma Resumes at The Hague, and Breaks Down—and the House Vote Waits With No Hour Named</news:title>
 </news:news>
 </url>
 </urlset>
