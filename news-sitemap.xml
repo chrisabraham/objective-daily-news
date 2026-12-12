@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/editions/2026-12-12-saturday-culture.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-12T04:10:00-05:00</news:publication_date>
+<news:title>Abu Dhabi Opens the Guggenheim After Twenty Years, Stockholm Hands Anne Carson the Nobel in Red Cowboy Boots, and Hong Kong Rebuilds the Bamiyan Buddhas in Light</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://objectivedailynews.com/editions/2026-12-12-overnight-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-12T04:00:00-05:00</news:publication_date>
+<news:title>Saturday Opens on an Explosion in Serbia and Two Holiday Ceasefires—the Prva Iskra Plant at Barič Blows Up, a Belgrade Hospital Takes at Least 300 Patients, the Town Is Evacuated and No Cause Is Stated—Mr. Trump Says Mr. Putin Agreed to Stop the Fighting December 31 to January 2 and January 6 to 8, With December 24 to 26 Still Under Discussion, and That 3,404 Prisoners Will Go Home—Zaporizhzhia’s Count Rises From 25 Dead to 26 and the City Mourns—Kyiv Counts 151 Drones, Moscow Counts 892, Neither Verified—the Funding Bill Stands Signed in One Account and Awaiting Signature in Another—Milwaukee Names Its Dead—and Beijing Confirms Mr. Xi for Miami</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/editions/2026-12-12-midnight-watch.html</loc>
 <news:news>
 <news:publication>
@@ -119,17 +141,6 @@
 </news:publication>
 <news:publication_date>2026-12-10T12:00:00-05:00</news:publication_date>
 <news:title>Midday Corrects the Morning’s Counts—Chernihiv’s Rescue Is Complete: 32 Injured at the Shopping Centre, 37 in the Region—the Night’s Hits Settle at 14 Locations—Sloviansk Adds Two Killed and Six Injured, the Front Counts 164 Clashes—November Prices Fall 0.1 Percent in the Month, 3.7 Percent in the Year, Core at 2.9—Wall Street Opens Split—the Senate’s Only Road Is the House Bill—Jerusalem’s Session Opens at 5:30 P.M.—and at The Hague the Fifth Witness Has a Name: Vincent Go</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-12-10-overnight-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-10T04:00:00-05:00</news:publication_date>
-<news:title>Thursday Opens on a Sixth Night in Ukraine—105 Drones, 81 Downed or Suppressed, Hits at 18 Locations in One Count and 14 in Another—Moscow Counts 122 Downed and Claims Substations, a Chemical Plant and Two Ships—Chernihiv Closes at One Dead and 33 Injured—Asia’s Rally Trims: Kospi 1.8 Percent in the Later File—Mr. Thune Sets Up Votes on the House Bill—Jerusalem Votes Today—and P-0009 Is Due at The Hague</news:title>
 </news:news>
 </url>
 </urlset>
