@@ -1128,6 +1128,13 @@
 </image:image>
 </url>
 <url>
+<loc>https://objectivedailynews.com/editions/2026-12-12-midday-watch.html</loc>
+<lastmod>2026-12-12</lastmod>
+<image:image>
+<image:loc>https://objectivedailynews.com/images/cards/2026-12-12-midday-watch.png</image:loc>
+</image:image>
+</url>
+<url>
 <loc>https://objectivedailynews.com/editions/2026-12-12-midnight-watch.html</loc>
 <lastmod>2026-12-11</lastmod>
 <image:image>
@@ -1928,5 +1935,4 @@
 <image:loc>https://objectivedailynews.com/images/wordmark.png</image:loc>
 </image:image>
 </url>
-  <url><loc>https://objectivedailynews.com/sitemap.html</loc><lastmod>2026-12-12</lastmod></url>
 </urlset>
