@@ -483,3 +483,50 @@ a { overflow-wrap: break-word; }
 .special-band .kicker { margin-bottom: 8px; }
 .special-band h1.headline { margin-top: 2px; }
 .special-band .byline { margin-bottom: 10px; }
+
+/* ---------- Corrections (protocol of December 12, 2026) ----------
+   A page carries its own change history on its face: nothing on this
+   paper is ever changed silently. Three instruments, house styling
+   only — the loudness is in the placement and the wording. */
+.correction-notice {
+  background: var(--paper-lite);
+  border: 1px solid var(--rule);
+  border-top: 3px double var(--rule);
+  padding: 12px 16px 10px;
+  margin: 18px 0 22px;
+}
+.correction-notice .cn-head {
+  font-family: var(--label);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--claret);
+  margin: 0 0 6px;
+}
+.correction-notice p { font-size: 15.5px; line-height: 1.5; margin: 0; }
+.editor-note {
+  border-top: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
+  margin: 14px 24px 18px;
+  padding: 9px 2px 8px;
+  font-size: 15.5px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+.editor-note .en-label {
+  font-family: var(--label);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.corrections-block {
+  border-top: 2px solid var(--rule);
+  margin-top: 26px;
+  padding-top: 10px;
+}
+.corrections-block h2 { font-size: 19px; margin: 4px 0 8px; }
+.corrections-block p { font-size: 15.5px; line-height: 1.55; }
+.corrections-block .cb-standing { font-size: 12.5px; color: var(--ink-soft); }
