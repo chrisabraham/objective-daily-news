@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/editions/2026-12-13-sunday-reviews.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-13T04:10:00-05:00</news:publication_date>
+<news:title>The Fires of December Is the Book of the Week, Tantara Opens Slowly to Praise for Its Actors, and the JonBenét Ramsey Series Splits Its Critics Down the Middle</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://objectivedailynews.com/editions/2026-12-13-overnight-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-13T04:00:00-05:00</news:publication_date>
+<news:title>Sunday Opens in Mourning at Barič—Eleven Dead, 1,772 Treated, a Firefighter Among the Dead, Three Days of Mourning Beginning Today, and the Defence Minister Not Ruling Out Sabotage—Mr. Xi Has Left Beijing for Miami for Sessions Monday and Tuesday at Doral and a Dinner With Mr. Trump on Tuesday Night—Kyiv Counts 105 Drones, 80 Downed or Suppressed—Zaporizhzhia’s Bus Toll Stands at 27—Gaza Counts 11 Dead in 24 Hours and a Baby Boy Delivered From His Killed Mother Lives—the Houthis Claim Five Operations Against Saudi Targets and Riyadh Has Said Nothing—Mr. Trump Has Signed the Funding Bill—Milwaukee’s Center Ran Its Food Bank in the Lot Where the Shooting Happened—Belgium’s Government Has Fallen—and Mr. Puigdemont Is Home</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/editions/2026-12-13-midnight-watch.html</loc>
 <news:news>
 <news:publication>
@@ -97,17 +119,6 @@
 </news:publication>
 <news:publication_date>2026-12-11T12:00:00-05:00</news:publication_date>
 <news:title>Midday Settles the Night’s Arithmetic—the Air Force Counts 34 Missiles and 130 Drones Downed, Hits at 23 Locations—the Toll at Six in the Reuters Count, Five in the President’s, Eight Killed and 67 Injured in the Day’s Widest Tally—the Southern Bridge Reopens One Way Only, the Metro Still Halted—a Car Blast in Central Kyiv Kills Four, Prosecutors Open a Terrorism Case—a Minibus Is Hit in Zaporizhzhia: Five Killed, Seven Injured—Asia Closes: Kospi Down 5.36 Percent, Nikkei Down 3.76, Taiex Down 5.31—Wall Street Opens Mixed—the Senate Votes at 11:45, No Result at 1200—Jerusalem’s Cabinet Counted at 23 and at 25—Pyongyang Names Denuclearisation Its Enemy</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-12-11-overnight-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-11T04:00:00-05:00</news:publication_date>
-<news:title>Friday Opens on the Bridge and the Baltic—Six Killed in Ukraine in the Reuters Count—the Southern Bridge Closed From 11:42 P.M., Its Metro Still Stopped, Road Traffic Resumed in One Account and Restricted in Another—Moscow Counts 482 Drones Downed, With a Fire at Ust-Luga—Asia Falls: Kospi Down 4.3 Percent in One File and 4.95 in Another, Nikkei Down 3 and 3.35—the Senate Votes Late Friday Morning, the Money Ends at Midnight—Mr. Eisenkot Prays and Chairs His First Cabinet—Pyongyang Calls Its Programme Irreversible—and Chernihiv Mourns</news:title>
 </news:news>
 </url>
 </urlset>
