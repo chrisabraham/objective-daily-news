@@ -24,6 +24,7 @@ Motto: Gold from all the mud. Method: triangulation — bearings from many outle
 
 ## Special Reports
 
+- [Checks and Balances Are a Three-Way Street](https://objectivedailynews.com/special-reports/2026-12-21-checks-and-balances.html): Checks and balances are usually described as a restraint on the presidency. The constitutional text and the Federalist Papers describe something else: a (Filed 2026-12-21T08:33:00-05:00.)
 - [Frankie Valli, the Four Seasons' Falsetto, Dies at 92](https://objectivedailynews.com/special-reports/2026-12-21-frankie-valli.html): Frankie Valli, the Newark-born frontman whose falsetto led the Four Seasons through “Sherry,” “Big Girls Don’t Cry,” and “December 1963 (Oh, What a Night),” (Filed 2026-12-21T08:12:00-05:00.)
 - [Acoustic Sensors Record Far More Gunfire Than Police Logs Show](https://objectivedailynews.com/special-reports/2026-12-21-shotspotter.html): Networks of pole-mounted microphones in more than a hundred American cities record gunfire that never enters any police statistic. The Brookings Institution’s (Filed 2026-12-21T04:45:00-05:00.)
 - [AI Lip Reading and PIN Inference From Leaky Signals](https://objectivedailynews.com/special-reports/2026-12-20-leaky-signals.html): In the week after OpenAI released GPT-6.3 Astra, its first model to process audio and video natively as tokens, posters reported it ranking covered-screen (Filed 2026-12-20T21:45:00-05:00.)
