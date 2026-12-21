@@ -24,6 +24,7 @@ Motto: Gold from all the mud. Method: triangulation — bearings from many outle
 
 ## Special Reports
 
+- [Acoustic Sensors Record Far More Gunfire Than Police Logs Show](https://objectivedailynews.com/special-reports/2026-12-21-shotspotter.html): Networks of pole-mounted microphones in more than a hundred American cities record gunfire that never enters any police statistic. The Brookings Institution’s (Filed 2026-12-21T04:45:00-05:00.)
 - [AI Lip Reading and PIN Inference From Leaky Signals](https://objectivedailynews.com/special-reports/2026-12-20-leaky-signals.html): In the week after OpenAI released GPT-6.3 Astra, its first model to process audio and video natively as tokens, posters reported it ranking covered-screen (Filed 2026-12-20T21:45:00-05:00.)
 - [Person of Interest at Ten Years: The Surveillance Record](https://objectivedailynews.com/special-reports/2026-12-20-person-of-interest.html): The CBS series Person of Interest ended on June 21, 2016, after five seasons and 103 episodes dramatizing a government machine that read every feed and a (Filed 2026-12-20T12:30:00-05:00.)
 - [Small Machines in Large Numbers: The State of Swarm Intelligence in War, Rescue, and Science](https://objectivedailynews.com/special-reports/2026-12-20-swarm-intelligence.html): For half a century, governments have scattered small machines across battlefields, rubble, and rainforest: sensors that sleep in the dirt for months, robots a (Filed 2026-12-20T11:00:00-05:00.)
