@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/special-reports/2026-12-23-what-is-a-republican.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-23T07:26:00-05:00</news:publication_date>
+<news:title>What Is a Republican in 2026</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://objectivedailynews.com/special-reports/2026-12-23-what-is-a-democrat.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-23T07:24:00-05:00</news:publication_date>
+<news:title>What Is a Democrat in 2026</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://objectivedailynews.com/editions/2026-12-23-overnight-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-23T04:00:00-05:00</news:publication_date>
+<news:title>Pakistan Bombs Homes in Paktika and the Two Governments Give Two Tolls for the Same Morning—Twelve Civilians, Kabul Says; Nineteen Fighters, Islamabad Says; Nine, the Governor’s Spokesman Says to Another File—Israel Agrees to a Dialogue on Syria, Its Structure Undecided, a Day After Mr. Trump Said There Is No Immediate Plan on Iran and the Oil Price Fell Back—Asia’s Markets Steady as Mr. Trump Stops Short of the Chip Bill, the Bill Itself Still Unsigned and Beijing’s Answer Still Unnamed—Chinakuri Identifies Eight More of Its Dead, Twenty-Five in All, No Fresh Body Brought Up in the Night and the Divers Driven Back by the Water—Beirut’s Roads Blocked in the Widest Mobilisation of Twenty-Three Days of Protests, and Seoul’s Students Set to March at Dusk—the First Truce Window Opens at 1601 Eastern Today, and Clint Eastwood Is Dead at Ninety-Six at Carmel</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/editions/2026-12-23-midnight-watch.html</loc>
 <news:news>
 <news:publication>
@@ -119,28 +152,6 @@
 </news:publication>
 <news:publication_date>2026-12-21T08:12:00-05:00</news:publication_date>
 <news:title>Frankie Valli, the Four Seasons' Falsetto, Dies at 92</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/special-reports/2026-12-21-shotspotter.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-21T04:45:00-05:00</news:publication_date>
-<news:title>Acoustic Sensors Record Far More Gunfire Than Police Logs Show</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-12-21-overnight-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-21T04:00:00-05:00</news:publication_date>
-<news:title>Beirut's Dead Narrow to One Confirmed by the Health Ministry, Reuters Correcting Its Two-Dead File, and the Man Named as Hassan al-Miqdad—the Kerch Trains Still Stopped With No Resumption Announced and Russia Answering at Zaporizhzhia—Chinakuri Brings Up a Thirty-Sixth Body in the Night, the Located Count at Forty-Two in the Company's Bulletin and Fifty in Reuters' File—Bangladesh Counts Nine Dead by Police and Hospitals, Gives Its Border Officers Magistrates' Powers to June 2027, and Fortifies the Benapole Border—Thailand Rescues Two Hundred Forty Migrants From Island Camps in Krabi—and Seoul's Students From More Than Thirty Universities Set a Wednesday March of Five Thousand Against the Chief Justice's Impeachment</news:title>
 </news:news>
 </url>
 </urlset>
