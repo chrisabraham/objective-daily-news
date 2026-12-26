@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/editions/2026-12-26-saturday-culture.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-26T04:10:00-05:00</news:publication_date>
+<news:title>Addis Ababa Opens Its Video Art Festival Today, Calabar Opens Its Carnival Week, Pisa Opens Banksy in a Shipyard, Bolgatanga Opens Its Craft Expo, and Vienna Closes Its Christmas Market</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://objectivedailynews.com/editions/2026-12-26-overnight-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-26T04:00:00-05:00</news:publication_date>
+<news:title>Kyiv Counts Eleven Injured After Two Missile Waves in the Night, the East Bank Without Water — Finland's Second Violation Stands Unanswered in Detail While NATO Pledges a Stronger Eastern Defence — Chad's Army Puts Its Own Dead at Fifty-Six, More Than Double Its First Count — Peru Stands at Seventy-Three and Kinshasa at One Hundred Fifteen, and Ecuador Adds Seventeen — the Storm's Count Moves Again Overnight, and Dhaka's Lockdown Opens Its First Day Toward Monday at Benapole</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/editions/2026-12-26-midnight-watch.html</loc>
 <news:news>
 <news:publication>
@@ -86,17 +108,6 @@
 </news:publication>
 <news:publication_date>2026-12-24T12:00:00-05:00</news:publication_date>
 <news:title>The Christmas Truce Is Broadly Holding at Midday, and Both Sides Are Counting Violations: Russia Counts 346, Kyiv Counts Front-Line Breaches and No Long-Range Strikes — Wall Street Rises in a Shortened Session Toward a 1 P.M. Close, and Oil Falls Again After the President Rules Out Immediate Action on Iran — a Tug, or Two Tankers, off Oman: the Morning's One Projectile Arrives in Two Versions — the Houthis File a Second, Different List of Saudi Targets — Peru's Count Rises Again, to Sixty-One — Finland Finds the Wreckage and Still Cannot Name It — and Gaza's Daily Report Moves Its Truce Toll to 1,829</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-12-24-overnight-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-24T04:00:00-05:00</news:publication_date>
-<news:title>The Christmas Truce Holds Through Its First Night in Ukraine, With No Major Violation Reported by Either Side — Beijing Confirms the Trade Truce Extension to July 10, 2027, the Word Washington Lacked at Midnight — Tehran's Army Raises Its Hormuz Count to Eleven Ships in Two Days, Still Naming None, While Three Tankers Hit by Drones off Basra Are Named in Full — the Houthis Claim Three Saudi Energy Sites and the Coalition Counts One Missile and Four Drones — Peru's Count Rises Again, to Fifty-Six — Finland Still Cannot Say What Its Hornet Shot Down — and Kenya Is Declared Free of Ebola After Forty-Two Days</news:title>
 </news:news>
 </url>
 </urlset>
