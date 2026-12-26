@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/editions/2026-12-25-evening-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-25T18:00:00-05:00</news:publication_date>
+<news:title>The Day Whole at 1800: The Christmas Truce Reaches Its Last Hours With No Major Long-Range Strike Reported by Either Side, the United States Monitor Says It Is Holding, and Moscow Refuses the Extension to January 8 — Finland's Object Stands Named a Russian Kh-101, Its Ambassador Summoned in Helsinki, and Moscow Still Silent — Pope Leo's Christmas Message Is Answered in Bethlehem, Where the Feast Is Held in Full and the Pilgrims Are Still Few — the Storm's Christmas Count Rises to More Than 370 Flights Cancelled and More Than 2,000 Delayed, With About 190,000 Still Without Power — Iran's Hormuz Count Stands at Fourteen From the Army and Twelve From the Guard, Still None Named, and the Al Tarf's Two Men Are Still Missing — and in Dhaka the Window's First Day Ends Without a Traveller, and the Party Names a New Day, December 28, at Benapole</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/editions/2026-12-25-midday-watch.html</loc>
 <news:news>
 <news:publication>
@@ -86,17 +97,6 @@
 </news:publication>
 <news:publication_date>2026-12-24T00:00:00-05:00</news:publication_date>
 <news:title>The Christmas Truce Took Effect at 2301 in Kyiv Over a Day Counted at Sixteen, Eighteen, Nineteen and Twenty Dead — Washington Announces a Six-Month Extension of the Trade Truce With Beijing to July 10, 2027, Beijing Not Yet Confirming the Date and the Chip Bill Still Unsigned — the Assembly Appoints Catherine Pollard by Acclamation, the First Woman to Lead the United Nations, as Caretaker for Two Months — the Farm Bill Is Signed at Mar-a-Lago, the First Since 2018, and the Dow Closes Above 50,000 — Tehran's Services Claim Two, Four, Six and Seven Ships in Hormuz, No One Else Confirming Any of Them — Seoul's Students Marched to the Assembly and Went Home Peacefully — and Peru Counts Its San Gabán Dead at Thirty-One, Thirty-Two, Thirty-Four and Fifty-Four</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-12-23-evening-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-23T18:00:00-05:00</news:publication_date>
-<news:title>The Truce Took Effect at 1601 Over a Day That Killed Sixteen, Nineteen, Fourteen — the Count Depends on the File — Washington and Beijing Extend Their Trade Truce to July 10, 2027, the Chip Bill Still Unsigned, and the Dow Closes Above 50,000 — the Assembly Appoints Catherine Pollard by Acclamation, the First Woman to Lead the United Nations, for Two Months — the Farm Bill Is Signed at Mar-a-Lago, the First Since 2018 — Tehran Claims Four Tankers on Fire in Hormuz, No One Else Confirms It — Seoul's Students Marched, Counted at Five Thousand and at Eight Thousand Five Hundred — and Peru Counts Its Dead at Thirty-One, Thirty-Two and Thirty-Four</news:title>
 </news:news>
 </url>
 </urlset>
