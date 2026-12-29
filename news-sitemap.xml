@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/editions/2026-12-29-midnight-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-29T00:00:00-05:00</news:publication_date>
+<news:title>Cuba's Break With Washington Stands at Midnight With No Deadline Set for the Diplomats to Leave, and the Security Council Meets at Ten in the Morning in New York on the Strike</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/editions/2026-12-28-evening-watch.html</loc>
 <news:news>
 <news:publication>
@@ -119,17 +130,6 @@
 </news:publication>
 <news:publication_date>2026-12-27T04:00:00-05:00</news:publication_date>
 <news:title>Hezbollah Confirms Its Chief of Staff Is Dead in the Strike South of Beirut, and in Tel Aviv the Protest Fills the Highway and Hurts Thirty-One Officers by the Police Count — Gaza's Saturday Count Settles at Eleven in the Later Files, a Child Among Them, and the Toll Since December 10 at Seventy-Eight — Baghdad Passes a Second Quiet Night With the Group's Two Three-Day Clocks Running to Tuesday, and in Hormuz Two Iranian Services Count the Tankers Differently and Name None — Cuba Counts at Least Twenty-Two American Tankers Over Florida and Hears Its President Say There Will Be No Surrender, and No Strike Is Reported — Nigeria Counts Thirty-Nine Dead in Two Christmas Crushes, and the American Storm's Delay Count Climbs to Near Eight Thousand on the Return Weekend</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-12-27-midnight-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-27T00:00:00-05:00</news:publication_date>
-<news:title>The Day Closes at Midnight: Gaza's Saturday Count Rises to Eleven, a Child Among Them, and the Toll Since December 10 to Seventy-Eight — Baghdad's Embassy Hour Passes With No Attack Confirmed and Iran's Foreign Minister Counsels Calm, While the Group's Two Three-Day Clocks Run On — Iran's Navy Adds a Third Tanker Since Friday Night to the Hormuz Claims, Still Naming None, and the Al Tarf's Two Men Are Still Missing at Saturday's End — Kyiv's Count Stands as the Evening Left It, Four Dead and Twenty-Two Injured Across Ukraine, With the Next Pause Set for the New Year — Finland Gives No New Word in the Night, Its Two Investigations Running and Its Border Meeting Set for Early Next Week — and the Counts That Did Not Move Stand Where the Day Left Them: Peru at Seventy-Three, Kinshasa at One Hundred Fifteen, Congo's Ebola at Seven Thousand Twenty-One</news:title>
 </news:news>
 </url>
 </urlset>
