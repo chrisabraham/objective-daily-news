@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/special-reports/2026-12-30-liberation-theology.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-30T08:28:00-05:00</news:publication_date>
+<news:title>Liberation Theology: From Latin America to the World</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://objectivedailynews.com/editions/2026-12-30-overnight-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-30T04:00:00-05:00</news:publication_date>
+<news:title>The Strike Kyiv Was Warned Of Fell in the Night, on the Power Grid, Hours Before the Prisoners Cross in Belarus and the New Year Pause Opens</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/editions/2026-12-30-midnight-watch.html</loc>
 <news:news>
 <news:publication>
@@ -97,28 +119,6 @@
 </news:publication>
 <news:publication_date>2026-12-28T11:45:00-05:00</news:publication_date>
 <news:title>Two Meanings of ‘Immigrant,’ and the Population by Legal Status</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/special-reports/2026-12-28-us-strikes-havana.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-28T07:45:00-05:00</news:publication_date>
-<news:title>The United States Strikes Havana Harbor</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-12-28-overnight-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-28T04:00:00-05:00</news:publication_date>
-<news:title>Florida Ends Without an Announced Outcome and Moscow Says No to a Permanent Ceasefire — 197 Drones Over Ukraine in the Night, With Three Reported Dead in Zaporizhzhia and One in Zhytomyr in the Early Counts — Hezbollah's Funeral Pauses the Airport Blockade and the Blockade Returns by Evening, More Than Seventeen Strikes Fall in the Bekaa, and Gaza's Counts Still Do Not Agree — Serbia's Student-Backed Professor Takes the Presidency by a Landslide on a Third of the Vote Cast — the Chip Bill Becomes Law Without the President's Signature and Asia's Markets Fall on It — Congo's Ebola Dead Pass Seven Thousand — and the Nor'easter Comes Ashore for Monday</news:title>
 </news:news>
 </url>
 </urlset>
