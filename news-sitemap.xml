@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/editions/2026-12-30-midnight-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-30T00:00:00-05:00</news:publication_date>
+<news:title>The Council Heard the Havana Case and Adjourned Without a Vote, No Deadline for the Diplomats Was Set, and the Flight Ban Was Narrowed to Eastern Cuba</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/editions/2026-12-29-evening-watch.html</loc>
 <news:news>
 <news:publication>
@@ -108,17 +119,6 @@
 </news:publication>
 <news:publication_date>2026-12-28T04:00:00-05:00</news:publication_date>
 <news:title>Florida Ends Without an Announced Outcome and Moscow Says No to a Permanent Ceasefire — 197 Drones Over Ukraine in the Night, With Three Reported Dead in Zaporizhzhia and One in Zhytomyr in the Early Counts — Hezbollah's Funeral Pauses the Airport Blockade and the Blockade Returns by Evening, More Than Seventeen Strikes Fall in the Bekaa, and Gaza's Counts Still Do Not Agree — Serbia's Student-Backed Professor Takes the Presidency by a Landslide on a Third of the Vote Cast — the Chip Bill Becomes Law Without the President's Signature and Asia's Markets Fall on It — Congo's Ebola Dead Pass Seven Thousand — and the Nor'easter Comes Ashore for Monday</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-12-28-midnight-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-28T00:00:00-05:00</news:publication_date>
-<news:title>The Day Closes at Midnight: Florida Produces a Meeting and No Signature, the 20-Point Plan Still 90 Percent Written and Its Last Tenth Still Donbas and the Zaporizhzhia Plant — Russia's Sunday Attacks Kill Twelve Across Ukraine by the Associated Press Count, Kyiv Restores Water and Works at the Heat, and Ukraine Strikes the Elektrodetal Plant in Bryansk With Missiles of Its Own Making — Hezbollah Buries Its Chief of Staff South of Beirut, Israel Strikes the Bekaa the Same Day, and Gaza's Sunday Counts Do Not Agree — a Nor'easter Builds Off the Carolinas for Monday, With More Than Sixty Million in Its Path and New Jersey Under an Emergency From Midnight — and Thailand and Cambodia Mark One Year of Ceasefire in Guilin With the Crossings Still Closed and Twenty Thousand Cambodians Still Away From Home</news:title>
 </news:news>
 </url>
 </urlset>
