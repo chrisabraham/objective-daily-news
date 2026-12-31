@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/special-reports/2026-12-31-russia-ukraine-balance-of-power.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-31T12:30:00-05:00</news:publication_date>
+<news:title>Russia-Ukraine War: The Balance of Power at the Turn of 2027</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/special-reports/2026-12-31-child-gun-accident-deaths.html</loc>
 <news:news>
 <news:publication>
@@ -119,17 +130,6 @@
 </news:publication>
 <news:publication_date>2026-12-29T18:00:00-05:00</news:publication_date>
 <news:title>The Security Council Hears the Havana Case for Three and a Half Hours and Adjourned Without a Vote, Mr. Waltz Saying the President Did His Duty and the Secretary-General That the Force of Law Must Prevail Over the Law of Force</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/special-reports/2026-12-29-aca-turn-of-2027.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-29T14:30:00-05:00</news:publication_date>
-<news:title>The Affordable Care Act at the Turn of 2027</news:title>
 </news:news>
 </url>
 </urlset>
