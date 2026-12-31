@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/editions/2026-12-31-midnight-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-31T00:00:00-05:00</news:publication_date>
+<news:title>The New Year Ceasefire Took Effect at Four-O-One Eastern With Both Armies Confirming It, and the Second Half of the Prisoner Exchange Falls Due Today in Belarus</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/editions/2026-12-30-evening-watch.html</loc>
 <news:news>
 <news:publication>
@@ -97,17 +108,6 @@
 </news:publication>
 <news:publication_date>2026-12-29T04:00:00-05:00</news:publication_date>
 <news:title>The Security Council Meets at Ten This Morning on the Havana Strike With No Deadline Yet Set for the American Diplomats to Leave — President Putin Apologises to Finland for the Missile, Admits the Transport Aircraft as Well, and Blames a Technical Malfunction — Kyiv Warns of About Seventy Missiles Being Prepared Before the New Year Pause, Monday's Dead Are Counted at Seven in One File and Eight in Another, and a New Drone Attack Is Under Way Over the Capital in the Night — the Lists Are Agreed for Seven Hundred Prisoners a Side, on December 30 by Kyiv's Date and December 30 to 31 by Moscow's — Asia Rises on Tuesday, the Nikkei Back Above Sixty Thousand, While the Oil Price Is Given Three Ways — Gaza's Toll Reaches Seventy-Five Thousand in Its Ministry's Count, Beirut's Three Blasts Are a Shoe Factory Fire by One Account and Unresolved by the Rest — Serbia's Near-Complete Counts Converge Near Eighty-Five Per Cent With No Certified Final Yet — Congo's Count Stands at 14,001 Cases and 7,066 Dead in Kinshasa's Figures, 14,032 and 7,070 in the Africa CDC's — and the Passaic Is Forecast to Crest at 9.3 Feet at Little Falls on Tuesday Evening</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-12-29-midnight-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-29T00:00:00-05:00</news:publication_date>
-<news:title>Cuba's Break With Washington Stands at Midnight With No Deadline Set for the Diplomats to Leave, and the Security Council Meets at Ten in the Morning in New York on the Strike</news:title>
 </news:news>
 </url>
 </urlset>
