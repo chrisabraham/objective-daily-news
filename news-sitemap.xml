@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/editions/2027-01-01-midnight-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2027-01-01T00:00:00-05:00</news:publication_date>
+<news:title>The Year Turns With the Ceasefire Counted Two Ways and the Exchange Complete at 1,400 This Week, and No Long-Range Strike Reported by the American Monitors</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/special-reports/2026-12-31-as-it-happens.html</loc>
 <news:news>
 <news:publication>
@@ -141,17 +152,6 @@
 </news:publication>
 <news:publication_date>2026-12-30T04:00:00-05:00</news:publication_date>
 <news:title>The Strike Kyiv Was Warned Of Fell in the Night, on the Power Grid, Hours Before the Prisoners Cross in Belarus and the New Year Pause Opens</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-12-30-midnight-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-30T00:00:00-05:00</news:publication_date>
-<news:title>The Council Heard the Havana Case and Adjourned Without a Vote, No Deadline for the Diplomats Was Set, and the Flight Ban Was Narrowed to Eastern Cuba</news:title>
 </news:news>
 </url>
 </urlset>
