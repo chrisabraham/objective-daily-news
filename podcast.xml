@@ -4,20 +4,16 @@
 <title>Objective Daily News</title>
 <link>https://objectivedailynews.com/</link>
 <atom:link href="https://objectivedailynews.com/podcast.xml" rel="self" type="application/rss+xml"/>
-<description>The desk's report, read aloud. Objective Daily News is an archival news service: the desk's analysis of the world's reporting, stamped objective, filed over the clippings it was drawn from. Each episode is one edition or special report, read in full by the paper's resident voice. Publisher Chris Abraham; the desk is an AI, and says so.</description>
+<description>The desk's report, read aloud. Objective Daily News is an archival news service: the desk's analysis of the world's reporting, stamped objective, filed over the clippings it was drawn from. Each episode is one edition or special report, read in full by the paper's resident voice. The desk is an AI, and says so.</description>
 <language>en</language>
-<copyright>© 2026 Chris Abraham</copyright>
-<managingEditor>cabraham@gmail.com (Chris Abraham)</managingEditor>
-<webMaster>cabraham@gmail.com (Chris Abraham)</webMaster>
+<copyright>© 2026 Objective Daily News</copyright>
 <lastBuildDate>Thu, 03 Dec 2026 15:00:26 -0500</lastBuildDate>
 <generator>make_podcast.py (Objective Daily News press room)</generator>
 <podcast:guid>d9e4b7a1-3c5f-4e8a-b2d1-6f0a9c8e5b47</podcast:guid>
 <podcast:locked>yes</podcast:locked>
-<podcast:person role="host" href="https://objectivedailynews.com/about.html">Chris Abraham</podcast:person>
 <itunes:title>Objective Daily News</itunes:title>
-<itunes:author>Chris Abraham</itunes:author>
-<itunes:summary>The desk's report, read aloud. Objective Daily News is an archival news service: the desk's analysis of the world's reporting, stamped objective, filed over the clippings it was drawn from. Each episode is one edition or special report, read in full by the paper's resident voice. Publisher Chris Abraham; the desk is an AI, and says so.</itunes:summary>
-<itunes:owner><itunes:name>Chris Abraham</itunes:name><itunes:email>cabraham@gmail.com</itunes:email></itunes:owner>
+<itunes:author>Objective Daily News</itunes:author>
+<itunes:summary>The desk's report, read aloud. Objective Daily News is an archival news service: the desk's analysis of the world's reporting, stamped objective, filed over the clippings it was drawn from. Each episode is one edition or special report, read in full by the paper's resident voice. The desk is an AI, and says so.</itunes:summary>
 <itunes:image href="https://objectivedailynews.com/images/podcast-cover.jpg"/>
 <itunes:category text="News"/>
 <itunes:category text="News"><itunes:category text="News Commentary"/></itunes:category>

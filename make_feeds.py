@@ -62,7 +62,6 @@ DESCRIPTION = (
     "beneath it, stamped subjective. Founded 2026."
 )
 DESK = "Eunice"
-PUBLISHER = "Chris Abraham"
 
 # WebSub: the paper advertises Google's public hub in both feeds and
 # pings it after each press run, so subscribed readers and feed
@@ -213,7 +212,6 @@ def build_rss(items, base, built):
         f'<atom:link href="{HUB_URL}" rel="hub"/>',
         f"<description>{escape(DESCRIPTION)}</description>",
         f"<managingEditor>{DESK} (Editor and analyst)</managingEditor>",
-        f"<webMaster>{PUBLISHER} (Publisher)</webMaster>",
         "<language>en-us</language>",
         f"<lastBuildDate>{rfc822(built)}</lastBuildDate>",
         "<generator>make_feeds.py (Objective Daily News press room)</generator>",
@@ -608,10 +606,18 @@ def main():
     latest = max(it["published"] for it in items)
 
     news_xml, news_count = build_news_sitemap(items, built)
+    # The three syndication feeds carry a window of the newest items only:
+    # at 163 full-text items they crossed the GitHub connector's per-file
+    # snapshot limit (4,373,526 bytes, hit Nov 28, 2026) and could no
+    # longer be published at all. 75 items keeps every feed comfortably
+    # under it. The sitemaps and llms files below keep the full archive;
+    # only the feeds are windowed.
+    FEED_LIMIT = 75
+    feed_items = items[:FEED_LIMIT]
     outputs = {
-        "feed.xml": build_rss(items, base, built),
-        "atom.xml": build_atom(items, base, latest),
-        "feed.json": build_json_feed(items, base),
+        "feed.xml": build_rss(feed_items, base, built),
+        "atom.xml": build_atom(feed_items, base, latest),
+        "feed.json": build_json_feed(feed_items, base),
         "sitemap.xml": build_sitemap(base),
         "news-sitemap.xml": news_xml,
         "robots.txt": build_robots(base),

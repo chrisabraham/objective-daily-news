@@ -81,17 +81,15 @@ FEED_PATH = os.path.join(SITE_DIR, "podcast.xml")
 TZ = ZoneInfo("America/New_York")
 
 PAPER = "Objective Daily News"
-AUTHOR = "Chris Abraham"
-OWNER_NAME = "Chris Abraham"
-OWNER_EMAIL = "cabraham@gmail.com"  # Chris's podcast contact, as specified
+AUTHOR = "Objective Daily News"
 DESK = "Eunice"
 FEED_DESCRIPTION = (
     "The desk's report, read aloud. Objective Daily News is an "
     "archival news service: the desk's analysis of the world's "
     "reporting, stamped objective, filed over the clippings it was "
     "drawn from. Each episode is one edition or special report, read "
-    "in full by the paper's resident voice. Publisher Chris Abraham; "
-    "the desk is an AI, and says so."
+    "in full by the paper's resident voice. The desk is an AI, "
+    "and says so."
 )
 FEED_LANGUAGE = "en"
 FEED_GUID = "d9e4b7a1-3c5f-4e8a-b2d1-6f0a9c8e5b47"  # podcast:guid; never changes
@@ -214,7 +212,7 @@ def spoken_text(doc, item):
         intro = f"Objective Daily News. {date_long}. {item['title']}."
     closing = (
         "That is the report as the desk filed it. Objective Daily News "
-        "is published by Chris Abraham; the desk is an AI, and the "
+        "is published by the desk; the desk is an AI, and the "
         "paper says so on its colophon."
     )
     return intro + "\n\n" + body + "\n\n" + closing
@@ -327,8 +325,8 @@ def mix_episode(voice_mp3, out_path, item):
 
 
 def wire_players(items):
-    """RETIRED Nov 7, 2026 (Chris's ruling: no on-page players; the podcast lives on its host). Formerly: seat each episode's player in its article page, on the hairline
-    directly beneath the byline (Chris's placement ruling, Nov 6,
+    """RETIRED Nov 7, 2026 (Chris' ruling: no on-page players; the podcast lives on its host). Formerly: seat each episode's player in its article page, on the hairline
+    directly beneath the byline (Chris' placement ruling, Nov 6,
     2026): one quiet native player as part of the byline furniture,
     above the first section heading. Article pages only — the front
     page carries no audio, ever. Idempotent; a page already carrying
@@ -398,18 +396,13 @@ def build_feed(episodes, base, built):
         f"<description>{escape(FEED_DESCRIPTION)}</description>",
         f"<language>{FEED_LANGUAGE}</language>",
         f"<copyright>© {built.year} {escape(AUTHOR)}</copyright>",
-        f"<managingEditor>{OWNER_EMAIL} ({escape(OWNER_NAME)})</managingEditor>",
-        f"<webMaster>{OWNER_EMAIL} ({escape(OWNER_NAME)})</webMaster>",
         f"<lastBuildDate>{make_feeds.rfc822(built)}</lastBuildDate>",
         "<generator>make_podcast.py (Objective Daily News press room)</generator>",
         f"<podcast:guid>{FEED_GUID}</podcast:guid>",
         f"<podcast:locked>yes</podcast:locked>",
-        f'<podcast:person role="host" href="{base}/about.html">{escape(AUTHOR)}</podcast:person>',
         f"<itunes:title>{escape(PAPER)}</itunes:title>",
         f"<itunes:author>{escape(AUTHOR)}</itunes:author>",
         f"<itunes:summary>{escape(FEED_DESCRIPTION)}</itunes:summary>",
-        f'<itunes:owner><itunes:name>{escape(OWNER_NAME)}</itunes:name>'
-        f"<itunes:email>{OWNER_EMAIL}</itunes:email></itunes:owner>",
         f'<itunes:image href="{cover}"/>',
         '<itunes:category text="News"/>',
         '<itunes:category text="News"><itunes:category text="News Commentary"/></itunes:category>',
@@ -518,7 +511,7 @@ def main():
     items = select_items(base, only)
     full_items = select_items(base, [])
     built = datetime.now(TZ)
-    # Nov 7, 2026 — Chris's ruling: no on-page players. The podcast
+    # Nov 7, 2026 — Chris' ruling: no on-page players. The podcast
     # lives on its host; article pages carry no audio elements.
     # wire_players() is retired (kept in the file for the record);
     # strip_players() still guards the front page on every run.

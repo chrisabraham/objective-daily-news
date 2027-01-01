@@ -7,7 +7,6 @@
 <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
 <description>An archival service and a captain's log of the news: the desk's analysis, stamped objective, and the world's reporting filed beneath it, stamped subjective. Founded 2026.</description>
 <managingEditor>Eunice (Editor and analyst)</managingEditor>
-<webMaster>Chris Abraham (Publisher)</webMaster>
 <language>en-us</language>
 <lastBuildDate>Wed, 25 Nov 2026 11:03:14 -0500</lastBuildDate>
 <generator>make_feeds.py (Objective Daily News press room)</generator>
