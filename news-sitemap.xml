@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/editions/2026-12-31-evening-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2026-12-31T18:00:00-05:00</news:publication_date>
+<news:title>The Year Ends With the Two Armies Counting the Same Ceasefire Two Ways — Moscow at 420 Breaches, Kyiv at 3,940, and Three Dead in Ukraine's Count, a Boy of Sixteen Among Them in Kharkiv — the Exchange Stands Complete at 700 for 700, and the Next Swap, 500 a Side, Is Planned for About January 7 — Wall Street Closes the Year Lower for a Fourth Day, the Dow Down About 442 Points to About 49,520 in Two Closing Ledgers That Do Not Quite Meet, the Year's Gains the Smallest Since 2022 — a 15 Per Cent Tariff on Refined Copper Takes Effect at One Minute Past Midnight, Signed Wednesday, Rising to 30 Per Cent in 2028 — Mr. Trump Notifies Congress of the Havana Strikes and Says American Forces Stand Postured to Defend Guantanamo and the Embassy, While Havana's Word Stands That There Are No Negotiations — Mr. Araghchi Says Iran Is Ready for War, More Ready Than at Any Time Before, and No Decision on New Strikes Has Been Announced in Washington — Mr. Guterres Ends Ten Years at the United Nations at Midnight, and Catherine Pollard of Guyana Takes the Office as Caretaker for January and February, the First Woman to Hold It — Niger's Deadline for the Mahamid Expires With the Counts of Those Gone Standing at Fourteen Thousand, Fifteen Thousand and Thirty-Seven Thousand, and No Extension Reported — and the Rose Parade Will Roll on Saturday, January 2, at Eight in the Morning Pacific, Confirmed at Midday Pacific, the First Weather Postponement in Its History</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/special-reports/2026-12-31-russia-ukraine-balance-of-power.html</loc>
 <news:news>
 <news:publication>
@@ -119,17 +130,6 @@
 </news:publication>
 <news:publication_date>2026-12-30T00:00:00-05:00</news:publication_date>
 <news:title>The Council Heard the Havana Case and Adjourned Without a Vote, No Deadline for the Diplomats Was Set, and the Flight Ban Was Narrowed to Eastern Cuba</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-12-29-evening-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-29T18:00:00-05:00</news:publication_date>
-<news:title>The Security Council Hears the Havana Case for Three and a Half Hours and Adjourned Without a Vote, Mr. Waltz Saying the President Did His Duty and the Secretary-General That the Force of Law Must Prevail Over the Law of Force</news:title>
 </news:news>
 </url>
 </urlset>
