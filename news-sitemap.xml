@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/special-reports/2027-01-01-capitals-air-defense.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2027-01-01T10:00:00-05:00</news:publication_date>
+<news:title>How the World's Capitals Are Defended From the Air</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://objectivedailynews.com/editions/2027-01-01-overnight-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2027-01-01T04:00:00-05:00</news:publication_date>
+<news:title>Kyiv's Ceasefire Count Rises to 5,726 and Six Dead on the Truce's Last Day by Kyiv's Own Dating, and Mr. Trump Declines to Rule Out Ground Troops in Cuba</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/editions/2027-01-01-midnight-watch.html</loc>
 <news:news>
 <news:publication>
@@ -130,28 +152,6 @@
 </news:publication>
 <news:publication_date>2026-12-30T12:00:00-05:00</news:publication_date>
 <news:title>The Prisoners Crossed in Belarus at Midday, 350 From Each Side in the First Day's Buses at Nova Huta, With 350 More From Each Side Due Thursday to Complete the 700-for-700 — the Night's Strike on Ukraine Is Counted at 15 Ballistic Missiles, Up to 40 Cruise Missiles and About 350 Drones, the Miners of Kryvyi Rih Are All Brought Up, and the Dead Are Counted at One in the Kyiv Region by the Local Files and at Eight Across the Country by the Later Ones, While in Russia's Kursk Region the Toll at Lgov Stands at Ten — Havana Has Set No Deadline for the American Diplomats, the State Department Says So in Plain Words, the Stranded Americans Are Still Counted Only by the Rescuers at Five Thousand to Twelve Thousand, and American Airlines Does Not Expect to Fly Again Until January 2 — the Strait Counted More Ships Hit, by Projectiles in the British Log and by Mines and Explosions in Tehran's Two Naval Counts, and Brent Fell Anyway, Given at $87.15, $88.15 and $88.43 in the Day's Several Prints — Wall Street Turned Mostly Lower Before the Federal Reserve Minutes at Two O'Clock, Serbia's Annulment Hour Is Eight Tonight in Belgrade With the Count Now at 8,291 Stations and 84.93 Per Cent, Congo's Ledger Moved to 14,195 Cases and 7,184 Deaths in the New Bulletin Against 14,172 and 7,143 in the American Count, Gaza's Toll Stands Unmoved at 75,002, and the Passaic's Crest at Little Falls Stands Unproven Between 9.0 Feet in the Weather Service's Reading and 8.93 in the Gauge's</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/special-reports/2026-12-30-liberation-theology.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-30T08:28:00-05:00</news:publication_date>
-<news:title>Liberation Theology: From Latin America to the World</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-12-30-overnight-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-30T04:00:00-05:00</news:publication_date>
-<news:title>The Strike Kyiv Was Warned Of Fell in the Night, on the Power Grid, Hours Before the Prisoners Cross in Belarus and the New Year Pause Opens</news:title>
 </news:news>
 </url>
 </urlset>
