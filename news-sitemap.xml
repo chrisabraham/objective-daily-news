@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://objectivedailynews.com/editions/2027-01-01-evening-watch.html</loc>
+<news:news>
+<news:publication>
+<news:name>Objective Daily News</news:name>
+<news:language>en</news:language>
+</news:publication>
+<news:publication_date>2027-01-01T18:00:00-05:00</news:publication_date>
+<news:title>The New Year Truce Expires at 4:01 P.M. Eastern With No Extension Reported in the Files Read by Evening, the Two Counts Standing at 5,726 and at Moscow's Corrected 4,007, and the Next Pause Due January 5 to 7 in One Dating and January 6 to 8 in Another — in Gaza the Day's Toll Is Put at 18 by the Associated Press, at 20 in One Reuters File and at 17 by Al Jazeera, the Highest Since Mr. Eisenkot Took Office on December 10, With More Than 100 Dead Since That Day — Mr. Trump Says Nothing Is Imminent on Iran While Tehran Prepares to Receive Five Regional Foreign Ministers on Sunday, and on Cuba the Flight Ban Is Extended to Sunday Afternoon With Americans Put at 5,000 to 12,000 Still on the Island — in Kashmir the Police Count for the Gurez and Tulail Avalanches Stands at 72 Bodies Recovered and 10 Missing, the Search Stopped for the Night — the European Union's Ban on Russian Liquefied Natural Gas Is in Force in Full, With Storage at About 55 Per Cent — UNIFIL Begins Its Drawdown in Southern Lebanon on the First Day After Its Mandate Ended, Ms. Pollard Completes Her First Day at the United Nations, and in Pasadena the Rose Bowl Game Joins the Parade on Saturday</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://objectivedailynews.com/editions/2027-01-01-midday-watch.html</loc>
 <news:news>
 <news:publication>
@@ -152,17 +163,6 @@
 </news:publication>
 <news:publication_date>2026-12-31T00:00:00-05:00</news:publication_date>
 <news:title>The New Year Ceasefire Took Effect at Four-O-One Eastern With Both Armies Confirming It, and the Second Half of the Prisoner Exchange Falls Due Today in Belarus</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://objectivedailynews.com/editions/2026-12-30-evening-watch.html</loc>
-<news:news>
-<news:publication>
-<news:name>Objective Daily News</news:name>
-<news:language>en</news:language>
-</news:publication>
-<news:publication_date>2026-12-30T18:00:00-05:00</news:publication_date>
-<news:title>The Presidents Spoke for Forty Minutes at Moscow's Asking and the Kremlin Put a New Round of Talks at Abu Dhabi in January on the Calendar, Mr. Trump Saying Mr. Putin Had Released a Thousand Prisoners and Would Swap 1,404 More, 702 From Each Side, a Figure Neither Capital Confirms Against the 350-for-350 That Crossed in Belarus at Midday — the Federal Reserve's Minutes Show a Unanimous Committee Judging More Increases Likely and Inflation Progress Stalled, and Wall Street Closed Lower for a Third Day, the Dow Below 50,000 — the Government's Own Count Put the Crude Build at Five Million Barrels Against the Industry's Eight and a Half, and Brent Closed Its Day Near Eighty-Seven Dollars While the Strait Counted More Ships Hit — Havana's Deadline Still Does Not Exist in Any File, the Airspace Restriction Expired at Two O'Clock, and Two Americans Got Out on a Charter at Eight Hundred and Ten Dollars a Seat — Serbia's Annulment Hour Passed at Eight in Belgrade With No Filing Reported in the Evening Files, Congo's Ledger Stands Where the Morning Bulletin Left It, and Gaza's Toll Stands Unmoved at 75,002</news:title>
 </news:news>
 </url>
 </urlset>
